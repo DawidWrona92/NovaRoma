@@ -1,0 +1,8 @@
+; Nova Roma PC (Godot 4.6) — szkielet projektu. Logika w GDScript, dane z godot/data/*.json,
+; grafika z Kuźni Assetów (GLB). Szczegóły: ../README_PC.md
+config_version=5
+
+[application]
+
+config/name="Nova Roma PC"
+config/features=PackedStringArray("4.6")

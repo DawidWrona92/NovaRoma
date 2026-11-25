@@ -1,0 +1,9 @@
+# Kuźnia Assetów (prywatne repo Skills) — pobierana skryptem, nie trafia do publicznego repo
+/kuznia/
+/out/
+__pycache__/
+*.pyc
+# Godot
+/godot/.godot/
+/godot/.import/
+*.translation
