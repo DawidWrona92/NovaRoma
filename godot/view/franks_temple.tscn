@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://view/settlement.tscn" id="1"]
+
+[node name="FrankishTemple" instance=ExtResource("1")]
+asset_path = "res://generated/franks_temple.glb"
+
+[node name="CameraRig" parent="." index="3"]
+position = Vector3(0, 2.7, -0.35)
+
+[node name="Camera" parent="CameraRig" index="0"]
+position = Vector3(19.596, 13.064, 11.314)
+rotation_degrees = Vector3(-30, 60, 0)
+size = 11.3
+
+[editable path="CameraRig"]

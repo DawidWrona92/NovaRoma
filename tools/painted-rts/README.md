@@ -40,3 +40,17 @@ godot --path godot res://view/franks_hut.tscn
 ```
 
 Arkusze trafiają do `out/franks/hut/`. Wypiek wymaga roboczej gałęzi Skills `feat/joined-timber-frame`.
+
+## Frankowie · świątynia karolińska
+
+Model do odbioru korzysta z przepisu `godot/assets/franks/temple.json` i generatora `mpx.gen.chapel.build_stone_chapel`
+z gałęzi Skills `feat/axial-stone-chapel`. Ma wspólny obrys murów nawy i wieży, otwartą oś wnętrza oraz dobudowaną
+półkolistą apsydę. Arkusz pokazuje cztery widoki. Scena Godota pozwala przesuwać i przybliżać kamerę.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python tools/painted-rts/frankish_temple.py
+godot --headless --path godot --editor --import
+godot --path godot res://view/franks_temple.tscn
+```
+
+Arkusz i render Godota są w `out/franks/temple/`.

@@ -1,0 +1,16 @@
+{
+  "seed": 91,
+  "params": {
+    "width": 3.65,
+    "nave_depth": 5.8,
+    "tower_depth": 2.35,
+    "eave_height": 3.05,
+    "tower_height": 5.58,
+    "apse_radius": 1.15,
+    "nave_pitch": 38,
+    "tower_pitch": 34,
+    "stone": "stone_limestone_cut:b5afa0",
+    "roof": "roof_oak_shingles:566474",
+    "door_open": false
+  }
+}

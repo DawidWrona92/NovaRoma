@@ -87,3 +87,7 @@ Kuźnia ma już adapter Canvas 2D i atlasy v2, więc to rozszerzenie, nie nowy p
   w wolnych polach. Mur w narożach łączy się po skosie w grubości ściany. Przekrój komina zmniejszono z 0,80 do 0,47 m.
 
 - **Odbiór chaty:** Dawid zaakceptował model i potwierdził, że ślad cienia na styku ścian nadal jest widoczny w Godocie. Usterka pozostaje otwarta.
+
+- **Świątynia frankońska do odbioru:** model karoliński od podstaw. Ciągłe mury nawy i wieży, półkoliste otwory z klińcami,
+  zachodnia wieża wejściowa oraz wschodnia apsyda. Test promienia sprawdza oś od otwartej bramy przez nawę do wnętrza apsydy.
+  Godot wczytał tekstury GLB. Kadry w `out/franks/temple/`.
