@@ -19,6 +19,18 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Rejestr kitów** (`list_kits`) daje od razu przegląd: budynki (chata, dom, karczma, magazyn, gildia, zamek, namiot, stragan…),
   linie (palisada, płot), drzewa i krzewy, skały, rekwizyty.
 
+- **2026-11-27 — pierwsza scena w Godocie.** Przepis osady z terenem, drogą, trzema budynkami i drzewami
+  daje GLB z 149 908 trójkątami. Godot 4.7.2 zaimportował 183 instancje siatki. Test sceny startowej
+  potwierdził kamerę ortograficzną, przesuwanie i zmianę zbliżenia. Walidator Khronos zgłosił zero błędów i ostrzeżeń.
+  Render OpenGL zapisano lokalnie w `out/review/osada-godot.png`.
+
+- **2026-11-27 — próba Painted RTS.** Porównanie oryginalnych generatorów Canvas z `neutral` i `painted-rts`
+  obejmuje dwa zbliżenia i te same role obiektów. Nowe próbkowanie materiałów i ciągłe światło są w roboczej
+  gałęzi `feat/painted-rts` repo Skills. Eksport sceny zawiera 140 912 trójkątów. Godot 4.7.2 wczytał
+  151 powierzchni z teksturami, w tym teren, a walidator Khronos zgłosił zero błędów i ostrzeżeń.
+  Różnice w sylwecie postaci, koronie drzewa i barwie drogi pozostają widoczne. Przed produkcją assetów czekamy
+  na ocenę sceny. Ekonomia zostaje na koniec.
+
 ## 2. Gdzie dokumentacja zawiodła
 
 - **Kierunki sprite'a a izometria.** Atlas z `directions=4` ma kierunki `s,w,n,e` i są to widoki *ortogonalne* (budynek „od frontu”). Budynek na
@@ -31,6 +43,9 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   wzorcami nie jest gwarantowana (dokumentacja sama rozróżnia zgodność w ustalonym środowisku).
 - **Godot:** tylko wzmianka o 4.6.3 i instalatorze (`tools/install_godot.py`, weryfikuje sumy); przykładów nie mogłem uruchomić — brak Godota
   w kontenerze. Pierwszy test importu to zadanie następnego kroku.
+- **Kolory terenu w GLB:** statyczny eksport nie przenosi proceduralnego wzoru podłoża, a Godot 4.7.2
+  zaimportował kolory wierzchołków z wyłączonym użyciem w albedo. Skrypt wypieku przypisuje trójkątom warianty
+  palety terenu Kuźni, a scena Godota włącza kolory wierzchołków dla tych materiałów. Detale tekstury pozostają do osobnego etapu.
 
 ## 3. Rozszerzenia i koszt
 
@@ -63,3 +78,12 @@ W przyszłości Kuźnię Assetów trzeba będzie dostosować do:
 - **wypieku pod gry webowe** jak stara Nova Roma: mała liczba kolorów, kwantyzacja/WebP, budżet rozmiaru (artefakt/plik HTML ≈ 16 MB),
   ładowanie przez adapter bez zależności, bez Godota.
 Kuźnia ma już adapter Canvas 2D i atlasy v2, więc to rozszerzenie, nie nowy projekt; do ustalenia po etapie PC.
+
+- **2026-11-27 — frankońska chata do odbioru.** Oryginalny sprite z Nova Roma posłużył za odniesienie dla kamiennego parteru,
+  ryglowego piętra i czerwonego dachu. Nowy przepis korzysta z docinanych belek, podbitki, trzystopniowego wejścia i otwartego przewodu kominowego.
+  Próbki oryginał / przed / po i cztery widoki są w `out/franks/hut/`. Świątynia czeka na zakończenie odbioru chaty.
+
+- **Korekta po uwagach do chaty:** lica obu kondygnacji wyrównane. Ryglówka ma ciągłe słupy i lustrzane zastrzały
+  w wolnych polach. Mur w narożach łączy się po skosie w grubości ściany. Przekrój komina zmniejszono z 0,80 do 0,47 m.
+
+- **Odbiór chaty:** Dawid zaakceptował model i potwierdził, że ślad cienia na styku ścian nadal jest widoczny w Godocie. Usterka pozostaje otwarta.

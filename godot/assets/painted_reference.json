@@ -1,0 +1,172 @@
+{
+  "seed": 83,
+  "review": {
+    "width": 960,
+    "height": 600,
+    "ppm": 37,
+    "far": 0.69,
+    "target": [
+      0,
+      2,
+      0.8
+    ],
+    "person": [
+      1.0,
+      3.45
+    ]
+  },
+  "terrain": {
+    "extent": [
+      -42,
+      -42,
+      42,
+      42
+    ],
+    "cell": 1.1,
+    "bump": 0.035,
+    "paths": [
+      {
+        "points": [
+          [
+            -44,
+            3.2
+          ],
+          [
+            0,
+            3.2
+          ],
+          [
+            44,
+            3.2
+          ]
+        ],
+        "width": 1.7,
+        "ruts": false
+      }
+    ]
+  },
+  "items": [
+    {
+      "kit": "house",
+      "id": "house",
+      "at": [
+        -3.8,
+        0.3
+      ],
+      "params": {
+        "width": 4.4,
+        "depth": 3.65,
+        "ground_h": 2.05,
+        "upper_h": 1.75,
+        "jetty": 0.17,
+        "pitch_deg": 46,
+        "ground_wall": "stone_limestone_cut",
+        "upper_wall": "plaster_limewashed",
+        "roof": "roof_clay_tiles:bd572f",
+        "weathering": {
+          "age": 0.55,
+          "moisture": 0.5,
+          "exposure": 0.45
+        },
+        "win_upper": [
+          0.57,
+          0.76
+        ],
+        "win_ground": [
+          0.46,
+          0.6
+        ],
+        "door_height": 1.7
+      }
+    },
+    {
+      "kit": "house",
+      "id": "stone_hall",
+      "at": [
+        2.3,
+        -2.35
+      ],
+      "yaw": 90,
+      "params": {
+        "width": 2.8,
+        "depth": 6.7,
+        "storeys": 1,
+        "ground_h": 3.15,
+        "frame": false,
+        "chimney": false,
+        "roof": "roof_oak_shingles:64778b",
+        "pitch_deg": 49,
+        "ground_wall": "stone_limestone_cut",
+        "shutters": false,
+        "win_ground": [
+          0.55,
+          1.2
+        ],
+        "lit_windows": 0
+      }
+    },
+    {
+      "kit": "house",
+      "id": "stone_tower",
+      "at": [
+        5.9,
+        -2.35
+      ],
+      "yaw": 90,
+      "params": {
+        "width": 2.4,
+        "depth": 2.4,
+        "ground_h": 3.15,
+        "upper_h": 4.0,
+        "storeys": 2,
+        "roof": "roof_oak_shingles:64778b",
+        "pitch_deg": 63,
+        "hip": true,
+        "chimney": false,
+        "frame": false,
+        "ground_wall": "stone_limestone_cut",
+        "upper_wall": "stone_limestone_cut",
+        "shutters": false,
+        "win_upper": [
+          0.48,
+          1.1
+        ],
+        "win_ground": [
+          0.45,
+          0.62
+        ],
+        "lit_windows": 0
+      }
+    },
+    {
+      "kit": "oak",
+      "id": "oak",
+      "at": [
+        -8.3,
+        0.7
+      ],
+      "params": {
+        "height": 6.1,
+        "crown_radius": 2.1,
+        "leaf_density": 1.45,
+        "max_foliage_triangles": 10500,
+        "foliage_budget_leaf_scale": 1.65
+      }
+    },
+    {
+      "grass": true,
+      "count": 140,
+      "region": [
+        -13,
+        -11,
+        13,
+        11
+      ],
+      "height": [
+        0.12,
+        0.24
+      ],
+      "broad": true
+    }
+  ]
+}

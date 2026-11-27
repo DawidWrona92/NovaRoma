@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://view/settlement.tscn" id="1"]
+
+[sub_resource type="Environment" id="Environment_painted"]
+background_mode = 1
+background_color = Color(0.25, 0.33, 0.22, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.88, 0.93, 1, 1)
+ambient_light_energy = 0.66
+
+[node name="PaintedReference" instance=ExtResource("1")]
+asset_path = "res://generated/painted_reference.glb"
+
+[node name="WorldEnvironment" parent="." index="1"]
+environment = SubResource("Environment_painted")
+
+[node name="Sun" parent="." index="2"]
+rotation_degrees = Vector3(-57, -36, 0)
+light_color = Color(1, 0.91, 0.78, 1)
+light_energy = 0.70
+directional_shadow_mode = 0
+
+[node name="CameraRig" parent="." index="3"]
+position = Vector3(0, 2, 0.8)
+
+[node name="Camera" parent="CameraRig" index="0"]
+position = Vector3(16, 13.064, 16)
+rotation_degrees = Vector3(-30, 45, 0)
+size = 16.2162
+
+[editable path="CameraRig"]

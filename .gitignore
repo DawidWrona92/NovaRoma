@@ -7,3 +7,4 @@ __pycache__/
 /godot/.godot/
 /godot/.import/
 *.translation
+/godot/generated/

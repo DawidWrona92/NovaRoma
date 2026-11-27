@@ -1,0 +1,21 @@
+{
+  "seed": 83,
+  "terrain": {
+    "extent": [-24, -21, 24, 21],
+    "cell": 0.45,
+    "bump": 0.06,
+    "paths": [
+      {"points": [[-24, 4], [-10, 2], [2, 2], [13, 0], [24, -4]], "width": 2.6}
+    ]
+  },
+  "items": [
+    {"kit": "cabin", "id": "cabin", "at": [-4.5, -2.6], "yaw": 0},
+    {"kit": "storehouse", "id": "storehouse", "at": [4.2, -4.4], "yaw": 15},
+    {"kit": "cabin", "id": "cottage", "at": [2.5, 6.0], "yaw": 180},
+    {"kit": "oak", "at": [-9.3, -4.7], "params": {"max_foliage_triangles": 3000}},
+    {"kit": "birch", "at": [-6.2, 6.2], "params": {"max_foliage_triangles": 3000}},
+    {"kit": "oak", "at": [10.4, 4.0], "params": {"max_foliage_triangles": 3000}},
+    {"kit": "birch", "at": [10.2, -8.8], "params": {"max_foliage_triangles": 3000}},
+    {"kit": "oak", "at": [-3.0, -10.5], "params": {"max_foliage_triangles": 3000}}
+  ]
+}

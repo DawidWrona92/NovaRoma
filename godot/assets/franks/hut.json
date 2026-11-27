@@ -1,0 +1,28 @@
+{
+  "seed": 83,
+  "params": {
+    "width": 4.4,
+    "depth": 3.65,
+    "ground_h": 2.05,
+    "upper_h": 1.75,
+    "jetty": 0.0,
+    "pitch_deg": 46,
+    "ground_wall": "stone_limestone_cut",
+    "upper_wall": "plaster_limewashed",
+    "roof": "roof_clay_tiles:bd572f",
+    "weathering": {"age": 0.55, "moisture": 0.50, "exposure": 0.45},
+    "win_upper": [0.57, 0.76],
+    "win_ground": [0.46, 0.60],
+    "door_height": 1.7,
+    "door_lantern": false,
+    "entry_steps": 3,
+    "win_spacing": 1.25,
+    "sill_upper": 0.66,
+    "gable_windows": false,
+    "joined_frame": true,
+    "soffit": true,
+    "chimney_flue": 0.26,
+    "chimney_width": 0.47,
+    "chimney_rise": 0.52
+  }
+}
