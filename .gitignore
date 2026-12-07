@@ -7,4 +7,12 @@ __pycache__/
 /godot/.godot/
 /godot/.import/
 *.translation
-/godot/generated/
+# Zachowujemy wybrane migawki potrzebne do odtworzenia widoków w Godocie.
+/godot/generated/*
+!/godot/generated/settlement.glb
+!/godot/generated/painted_reference.glb
+!/godot/generated/franks_hut.glb
+!/godot/generated/franks_temple.glb
+!/godot/generated/franks_woodcutter.glb
+!/godot/generated/franks_forester.glb
+!/godot/generated/franks_hunter.glb

@@ -39,12 +39,12 @@ godot --headless --path godot --editor --import
 godot --path godot res://view/franks_hut.tscn
 ```
 
-Arkusze trafiają do `out/franks/hut/`. Wypiek wymaga roboczej gałęzi Skills `feat/joined-timber-frame`.
+Arkusze trafiają do `out/franks/hut/`. Wypiek wymaga roboczej gałęzi Skills `feat/novaroma-current-main`.
 
 ## Frankowie · świątynia karolińska
 
 Model do odbioru korzysta z przepisu `godot/assets/franks/temple.json` i generatora `mpx.gen.chapel.build_stone_chapel`
-z gałęzi Skills `feat/axial-stone-chapel`. Ma wspólny obrys murów nawy i wieży, otwartą oś wnętrza oraz dobudowaną
+z gałęzi Skills `feat/novaroma-current-main`. Ma wspólny obrys murów nawy i wieży, otwartą oś wnętrza oraz dobudowaną
 półkolistą apsydę. Arkusz pokazuje cztery widoki. Scena Godota pozwala przesuwać i przybliżać kamerę.
 
 ```bash
@@ -54,3 +54,28 @@ godot --path godot res://view/franks_temple.tscn
 ```
 
 Arkusz i render Godota są w `out/franks/temple/`.
+
+## Frankowie · trzy chaty wiejskie
+
+Modele z `godot/assets/franks/rural_workyards.json` przyjmują wspólną konstrukcję drewnianą z niską podmurówką
+i strzechą formowaną z warstw słomy. To stylizacja wczesnośredniowiecznego zaplecza osady, osadzona w realiach
+lat 800–900. Obok wejść zaplanowano stanowiska pracy. Drwal ma pień i stos kłód, leśnik grządkę sadzonek
+z wejściem w plecionym ogrodzeniu, myśliwy ramę z rozpiętą skórą. Wypiek sprawdza, czy osprzęt zostawia
+wolne dojście do drzwi. Trzy budynki można importować jako osobne GLB.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python tools/painted-rts/frankish_workyards.py
+godot --headless --path godot --editor --import
+godot --path godot res://view/franks_workyards.tscn
+```
+
+Skrypt wymaga rozszerzeń Nova Roma na bazie `Skills/main` (`1fd50930`). Użyty stan roboczy to lokalny commit `d5ac6222` na `feat/novaroma-current-main`. Gotowe migawki GLB są w repo gry. Arkusz i scena porównawcza są w `out/franks/workyards/`.
+
+Po korekcie modele mają osobne bryły: jednospadową wiatę drwala, czterospadową chatę leśnika z bocznym wejściem
+i wyższą chatę myśliwego z poprzecznym, otwartym skrzydłem. Stanowisko myśliwego ma stół z narzędziem i
+śladami krwi oraz dwie rozpięte skóry.
+
+Każdy GLB zawiera łóżko (materac 0,86 × 1,90 m) i stół (1,35 × 0,72 m).
+Wypiek sprawdza obrysy rzeczywistych siatek mebli względem lica wewnętrznego ścian oraz wolne przejścia.
+Arkusz `rzuty-wnetrz.png` zapisuje wymiary i rozmieszczenie wyposażenia. Zbliżenie myśliwego trafia do
+`stanowisko-mysliwego.png`.

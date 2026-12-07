@@ -1,0 +1,231 @@
+{
+  "common": {
+    "storeys": 1,
+    "ground_h": 1.9,
+    "plinth": 0.16,
+    "wall_t": 0.18,
+    "frame": false,
+    "joined_frame": true,
+    "windows": false,
+    "gable_windows": false,
+    "chimney": false,
+    "door_lantern": false,
+    "door_width": 0.81,
+    "door_height": 1.63,
+    "ground_wall": "wood_oak_riven:756046",
+    "upper_wall": "wood_oak_riven:6a543c",
+    "overhang": 0.32,
+    "gable_overhang": 0.29,
+    "weathering": {
+      "age": 0.23,
+      "moisture": 0.31,
+      "exposure": 0.42
+    }
+  },
+  "buildings": [
+    {
+      "id": "woodcutter",
+      "label": "Chata drwala",
+      "seed": 114,
+      "house": {
+        "width": 4.7,
+        "depth": 3.5,
+        "pitch_deg": 37,
+        "ground_h": 2.2
+      },
+      "props": [
+        {
+          "kit": "shelter",
+          "at": [
+            -3.38,
+            0.3
+          ],
+          "yaw": -90,
+          "params": {
+            "width": 2.85,
+            "depth": 2.12,
+            "eave": 1.78,
+            "ridge": 2.31
+          }
+        },
+        {
+          "kit": "woodpile",
+          "at": [
+            -3.3,
+            -0.15
+          ],
+          "yaw": 90,
+          "params": {
+            "cols": 6,
+            "rows": 4,
+            "with_roof": false
+          }
+        },
+        {
+          "kit": "stump_axe",
+          "at": [
+            -3.12,
+            1.42
+          ]
+        },
+        {
+          "kit": "axe",
+          "at": [
+            -4.16,
+            1.67
+          ],
+          "yaw": 0,
+          "roll": 19
+        }
+      ]
+    },
+    {
+      "id": "forester",
+      "label": "Chata leśnika",
+      "seed": 115,
+      "house": {
+        "width": 5.1,
+        "depth": 3.65,
+        "pitch_deg": 34,
+        "ground_h": 2.04,
+        "hip": true,
+        "door_side": "right"
+      },
+      "props": [
+        {
+          "kit": "seedling_bed",
+          "at": [
+            1.21,
+            2.86
+          ],
+          "params": {
+            "width": 2.4,
+            "depth": 1.25,
+            "columns": 4
+          }
+        },
+        {
+          "kit": "wattle_fence",
+          "at": [
+            0,
+            0
+          ],
+          "params": {
+            "points": [
+              [
+                0,
+                3.69
+              ],
+              [
+                0,
+                2.13
+              ],
+              [
+                2.52,
+                2.13
+              ],
+              [
+                2.52,
+                3.69
+              ],
+              [
+                1.65,
+                3.69
+              ]
+            ],
+            "height": 0.52
+          }
+        },
+        {
+          "kit": "shovel",
+          "at": [
+            2.65,
+            2.46
+          ],
+          "yaw": 0,
+          "roll": 7
+        },
+        {
+          "kit": "basket",
+          "at": [
+            -0.3,
+            3.28
+          ],
+          "params": {
+            "variant": "deep"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter",
+      "label": "Chata myśliwego",
+      "seed": 116,
+      "house": {
+        "width": 4.0,
+        "depth": 4.55,
+        "ground_h": 2.35,
+        "door_height": 1.7,
+        "pitch_deg": 48
+      },
+      "props": [
+        {
+          "kit": "shelter",
+          "at": [
+            3.15,
+            0.65
+          ],
+          "yaw": 90,
+          "params": {
+            "width": 2.56,
+            "depth": 2.25,
+            "eave": 1.89,
+            "ridge": 2.66,
+            "roof": "gable"
+          }
+        },
+        {
+          "kit": "processing_table",
+          "at": [
+            3.1,
+            1.03
+          ]
+        },
+        {
+          "kit": "hide_rack",
+          "at": [
+            3.18,
+            2.38
+          ],
+          "params": {
+            "width": 1.83,
+            "height": 1.45
+          }
+        },
+        {
+          "kit": "hide_rack",
+          "at": [
+            3.82,
+            -0.07
+          ],
+          "yaw": 90,
+          "params": {
+            "width": 1.35,
+            "height": 1.33,
+            "material": "leather_worn_brown:a87c52"
+          }
+        },
+        {
+          "kit": "bucket",
+          "at": [
+            2.18,
+            2.05
+          ],
+          "params": {
+            "variant": "water"
+          }
+        }
+      ]
+    }
+  ]
+}

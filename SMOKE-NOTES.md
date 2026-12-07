@@ -91,3 +91,12 @@ Kuźnia ma już adapter Canvas 2D i atlasy v2, więc to rozszerzenie, nie nowy p
 - **Świątynia frankońska do odbioru:** model karoliński od podstaw. Ciągłe mury nawy i wieży, półkoliste otwory z klińcami,
   zachodnia wieża wejściowa oraz wschodnia apsyda. Test promienia sprawdza oś od otwartej bramy przez nawę do wnętrza apsydy.
   Godot wczytał tekstury GLB. Kadry w `out/franks/temple/`.
+
+- **Trzy frankońskie chaty wiejskie do odbioru:** drwal, leśnik i myśliwy w jednej rodzinie drewnianych budynków
+  ze strzechą, stylizowanej na okres 800–900. Role rozróżniają stos kłód z pniem, ogrodzona grządka sadzonek
+  i rama do suszenia skóry. Wypiek sprawdza wolne dojścia do drzwi. Każda chata ma własny GLB.
+  Dwa ujęcia per obiekt i wspólny render Godota są w `out/franks/workyards/`.
+
+- **Korekta trzech chat:** osobne bryły i stanowiska pracy. Wnętrza mierzone od lica ścian:
+  drwal 4,34 × 3,14 m, leśnik 4,74 × 3,29 m, myśliwy 3,64 × 4,19 m. Modele zawierają łóżko i stół.
+  Skrypt sprawdza obrysy mebli oraz dojścia. Myśliwy ma otwarte skrzydło robocze ze skórami i stołem ze śladami obróbki.

@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://generated/franks_woodcutter.glb" id="1"]
+[ext_resource type="PackedScene" path="res://generated/franks_forester.glb" id="2"]
+[ext_resource type="PackedScene" path="res://generated/franks_hunter.glb" id="3"]
+
+[sub_resource type="Environment" id="Environment_day"]
+background_mode = 1
+background_color = Color(0.15, 0.20, 0.17, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.86, 0.91, 1, 1)
+ambient_light_energy = 0.57
+
+[node name="FrankishWorkyards" type="Node3D"]
+
+[node name="Woodcutter" parent="." instance=ExtResource("1")]
+position = Vector3(-8.4, 0, 0)
+
+[node name="Forester" parent="." instance=ExtResource("2")]
+
+[node name="Hunter" parent="." instance=ExtResource("3")]
+position = Vector3(8.4, 0, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_day")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-49, -28, 0)
+light_color = Color(1, 0.93, 0.8, 1)
+light_energy = 0.72
+shadow_enabled = true
+directional_shadow_max_distance = 60.0
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(8.55, 18, 23.4)
+rotation_degrees = Vector3(-33, 20, 0)
+projection = 1
+current = true
+size = 17.9

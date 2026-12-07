@@ -3,29 +3,24 @@
 Edycja PC w Godocie 4 (3D, kamera izometryczna). Zasady i dane przenosimy z wersji webowej (`Nova_Roma.html`, bez zmian),
 logikę piszemy od nowa w GDScript (bez skrótów), a całą grafikę generujemy Kuźnią Assetów.
 
-## Uruchomienie sceny osady
+## Uruchomienie przeglądu w Godocie
 
-W katalogu repozytorium uruchom poniższe polecenia. Pierwsze jest potrzebne, gdy nie masz jeszcze kopii Kuźni.
-Użyj Godota 4.6 lub nowszego i środowiska Python z zależnościami Kuźni (`kuznia/modern-pixel/tests/requirements.txt`).
+W katalogu repozytorium uruchom poniższe polecenia w Godocie 4.6 lub nowszym. Repozytorium zawiera
+samodzielne migawki GLB z teksturami. Do obejrzenia scen nie trzeba odtwarzać wypieku ani pobierać Kuźni.
 
 ```bash
-bash scripts/fetch_kuznia.sh /ścieżka/do/Skills
-python scripts/build_godot_assets.py
 godot --headless --path godot --editor --import
-godot --path godot
+godot --path godot res://view/painted_reference.tscn
 ```
 
-W chmurze użyj Pythona z `/workspace/.nova-dev/venv/bin/python` i katalogów XDG wskazanych w instrukcji startowej środowiska.
-Strzałki przesuwają kamerę, rolka myszy zmienia zbliżenie. Przepis osady jest w `godot/assets/settlement.json`.
-Wygenerowany teren, droga, budynki i drzewa trafiają do lokalnego `godot/generated/settlement.glb`.
-Scena służy do sprawdzenia importu GLB i sterowania kamerą. Przenoszenie wyglądu ma pierwszeństwo, a ekonomia
-pozostaje na koniec.
+[Pakiet do przeglądu graficznego](docs/review/painted-rts/README.md) zawiera rendery, listę scen i instrukcje.
+Strzałki przesuwają kamerę, a rolka myszy przybliża widok w scenie referencyjnej.
 
 ## Wzorzec graficzny
 
 [Scena referencyjna Painted RTS](tools/painted-rts/README.md) zestawia oryginalną grafikę Canvas z wariantami
 `neutral` i `painted-rts` Kuźni w dwóch skalach. Obejmuje też sprite postaci oraz osobną scenę GLB w Godocie.
-Produkcja pozostałych assetów zacznie się po odbiorze porównania.
+Osobne sceny pokazują także postęp prac nad zabudową Franków.
 
 ## Struktura
 - `godot/` — projekt Godota (`scripts/` logika, `data/` dane JSON, `tests/` zgodność z JS).
@@ -35,5 +30,5 @@ Produkcja pozostałych assetów zacznie się po odbiorze porównania.
 
 ## Zasady
 - Kuźnia jest narzędziem, zasady gry należą do gry. Zmiany w generatorze opisujemy w `SMOKE-NOTES.md` (rozszerzenie i koszt).
-- Repo jest publiczne, a Kuźnia prywatna: do commitów nie wklejamy kodu ani danych Kuźni.
+- Repo jest publiczne, a Kuźnia prywatna: kopia kodu i danych źródłowych Kuźni pozostaje lokalna. Repo gry zawiera wynikowe GLB do odbioru.
 - Po każdym etapie: obraz lub działająca scena do oceny, notatka w SMOKE-NOTES.md, STOP do zgody.
