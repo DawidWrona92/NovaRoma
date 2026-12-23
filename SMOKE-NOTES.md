@@ -31,6 +31,14 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   Różnice w sylwecie postaci, koronie drzewa i barwie drogi pozostają widoczne. Przed produkcją assetów czekamy
   na ocenę sceny. Ekonomia zostaje na koniec.
 
+- **2026-12-23 — aktualizacja Kuźni do `main` `8b4150e3`.** Przebudowa układu: `modern-pixel/mpx` → `asset-forge/forge`, doszły
+  `animation-forge/`, `creature-forge/`, `terrain-forge/`, `vehicle-forge/`, jest `asset-forge/SPIS.md`. `fetch_kuznia.sh` bierze teraz
+  najnowszy `main` (23 MB). `house.py` działa z nowej kopii. `build_godot_assets.py` po zmianie nazw importów wypiekł osadę: 150 008
+  trójkątów (poprzednio 149 908); wynik sprawdzony tylko liczbowo (bez Godota), zapisany GLB zostawiony bez zmian.
+  **Braki:** generatorów `chapel` i `rural` (świątynia karolińska, chaty drwala, leśnika i myśliwego) nie ma na żadnej zdalnej gałęzi
+  Skills, więc tych modeli nie da się teraz wypiec od nowa; gotowe GLB w `godot/generated/` są bez zmian. Skrypty `tools/painted-rts/`
+  nadal wskazują stary układ `mpx`.
+
 ## 2. Gdzie dokumentacja zawiodła
 
 - **Kierunki sprite'a a izometria.** Atlas z `directions=4` ma kierunki `s,w,n,e` i są to widoki *ortogonalne* (budynek „od frontu”). Budynek na

@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 
 
 def bake_ground_materials(composition) -> None:
-    from mpx.materials import get_material, register_material
+    from forge.materials import get_material, register_material
 
     terrain = composition.terrain
     mesh = composition.scene.get("terrain").mesh
@@ -24,13 +24,13 @@ def bake_ground_materials(composition) -> None:
 
 def main() -> None:
     root = Path(__file__).resolve().parents[1]
-    forge = root / "kuznia" / "modern-pixel"
+    forge = root / "kuznia" / "asset-forge"
     if not forge.is_dir():
         raise SystemExit("Brak Kuźni. Uruchom scripts/fetch_kuznia.sh ze ścieżką do klona Skills.")
 
     sys.path.insert(0, str(forge))
-    from mpx.gen.compose import compose_scene
-    from mpx.scene_glb import export_scene_glb
+    from forge.gen.compose import compose_scene
+    from forge.scene_glb import export_scene_glb
 
     recipe = json.loads((root / "godot/assets/settlement.json").read_text(encoding="utf-8"))
     composition = compose_scene(recipe)
