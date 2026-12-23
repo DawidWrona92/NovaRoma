@@ -13,7 +13,7 @@ Porównanie dla Nova Roma PC wykorzystuje frankońską chatę z kamiennym parter
 
 ## Uruchomienie
 
-Uruchom z katalogu NovaRoma_2D. Potrzebny jest roboczy checkout Skills z profilem Painted RTS; `--skills` wskazuje jego lokalizację. Python wymaga zależności z pliku `modern-pixel/tests/requirements.txt` w Skills. Skrypt oryginału wymaga Playwright i systemowego Chromium; `CHROMIUM` pozwala wskazać inną binarkę.
+Uruchom z katalogu NovaRoma_2D. Potrzebna jest kopia Kuźni w `kuznia/` (`bash scripts/fetch_kuznia.sh`); `--skills` pozwala wskazać inną. Python wymaga zależności z pliku `kuznia/asset-forge/tests/requirements.txt`. Skrypt oryginału wymaga Playwright i systemowego Chromium; `CHROMIUM` pozwala wskazać inną binarkę.
 
 ```bash
 node tools/painted-rts/original.cjs
@@ -39,12 +39,13 @@ godot --headless --path godot --editor --import
 godot --path godot res://view/franks_hut.tscn
 ```
 
-Arkusze trafiają do `out/franks/hut/`. Wypiek wymaga roboczej gałęzi Skills `feat/novaroma-current-main`.
+Arkusze trafiają do `out/franks/hut/`. Parametry ryglówki złączonej, podbitki i schodów są w `build_house` na gałęzi Skills `nova-roma/generatory-franki`
+(pobranie: `KUZNIA_REF=nova-roma/generatory-franki bash scripts/fetch_kuznia.sh`).
 
 ## Frankowie · świątynia karolińska
 
-Model do odbioru korzysta z przepisu `godot/assets/franks/temple.json` i generatora `mpx.gen.chapel.build_stone_chapel`
-z gałęzi Skills `feat/novaroma-current-main`. Ma wspólny obrys murów nawy i wieży, otwartą oś wnętrza oraz dobudowaną
+Model do odbioru korzysta z przepisu `godot/assets/franks/temple.json` i generatora `forge.gen.chapel.build_stone_chapel`
+z gałęzi Skills `nova-roma/generatory-franki`. Ma wspólny obrys murów nawy i wieży, otwartą oś wnętrza oraz dobudowaną
 półkolistą apsydę. Arkusz pokazuje cztery widoki. Scena Godota pozwala przesuwać i przybliżać kamerę.
 
 ```bash
@@ -69,7 +70,8 @@ godot --headless --path godot --editor --import
 godot --path godot res://view/franks_workyards.tscn
 ```
 
-Skrypt wymaga rozszerzeń Nova Roma na bazie `Skills/main` (`1fd50930`). Użyty stan roboczy to lokalny commit `d5ac6222` na `feat/novaroma-current-main`. Gotowe migawki GLB są w repo gry. Arkusz i scena porównawcza są w `out/franks/workyards/`.
+Skrypt wymaga `forge.gen.rural` z gałęzi Skills `nova-roma/generatory-franki`. Gotowe migawki GLB w repo gry pochodzą z pierwotnych generatorów
+(lokalny commit `d5ac6222`, który przepadł); generatory odtworzono z tych migawek, więc ponowny wypiek różni się drobnymi detalami strzechy. Arkusz i scena porównawcza są w `out/franks/workyards/`.
 
 Po korekcie modele mają osobne bryły: jednospadową wiatę drwala, czterospadową chatę leśnika z bocznym wejściem
 i wyższą chatę myśliwego z poprzecznym, otwartym skrzydłem. Stanowisko myśliwego ma stół z narzędziem i

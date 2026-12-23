@@ -11,18 +11,18 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def main():
     parser = argparse.ArgumentParser(__doc__)
-    parser.add_argument("--skills", type=Path, default=ROOT.parent / "Skills")
+    parser.add_argument("--skills", type=Path, default=ROOT / "kuznia")
     parser.add_argument("--out", type=Path, default=ROOT / "out/painted-rts")
     parser.add_argument("--mode", choices=["2d", "glb", "both"], default="both")
     args = parser.parse_args()
-    sys.path.insert(0, str(args.skills.resolve() / "modern-pixel"))
+    sys.path.insert(0, str(args.skills.resolve() / "asset-forge"))
 
-    from mpx import iso2to1, render_directions, save_atlas
-    from mpx.gen.compose import compose_scene
-    from mpx.gen.humanoid import animation_scenes, build_humanoid
-    from mpx.render import render_scene
-    from mpx.scene_glb import export_scene_glb
-    from mpx.style import load_style
+    from forge import iso2to1, render_directions, save_atlas
+    from forge.gen.compose import compose_scene
+    from forge.gen.humanoid import animation_scenes, build_humanoid
+    from forge.render import render_scene
+    from forge.scene_glb import export_scene_glb
+    from forge.style import load_style
 
     out = args.out
     out.mkdir(parents=True, exist_ok=True)

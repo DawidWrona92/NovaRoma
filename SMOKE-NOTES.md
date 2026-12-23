@@ -39,6 +39,18 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   Skills, więc tych modeli nie da się teraz wypiec od nowa; gotowe GLB w `godot/generated/` są bez zmian. Skrypty `tools/painted-rts/`
   nadal wskazują stary układ `mpx`.
 
+- **2026-12-23 — odtworzenie utraconych generatorów.** `chapel`, `rural` i dodatki do `build_house` istniały tylko w lokalnym commicie,
+  którego nie wypchnięto. Wzorcem były zapisane GLB (porównanie obiekt po obiekcie: nazwa, materiał, liczba trójkątów, obrys, tolerancja 15 mm).
+  Wynik: chata frankońska 78/78 zgodnych, świątynia 36/36, obejścia drwala 31/32, leśnika 31/31, myśliwego 39/42 (różnice: losowy układ
+  snopków strzechy i 2 cm na wiązaniu jednej ramy). Skrypty `tools/painted-rts/` przepięte na `forge`, wszystkie cztery uruchomione
+  na kopii projektu. Zatwierdzonych GLB nie nadpisano. Godota nie było, więc importu nie sprawdzono.
+  **Wniosek:** rozszerzenie generatora wypychać do Skills w tym samym dniu, inaczej przepada razem ze środowiskiem.
+- **2026-12-23 — audyt nowej Kuźni na scenie referencyjnej.** `forge.py` zgłasza `entrance_blocked:stone_hall|stone_tower`
+  (drzwi domu wychodzą na wieżę świątyni). Scena się wypieka, przepisu jeszcze nie poprawiono.
+- **2026-12-23 — uwaga Dawida: świątynia za mała** wobec chat (nawa 3,65 m szerokości, chata leśnika 5,1 m w murach). Wymiary pochodzą
+  z zatwierdzonego `temple.json`, odtworzenie jest z nim zgodne. Przygotowany podgląd większego wariantu (nawa 5,6 × 9,0 m, dach wieży
+  ok. 9,7 m); czeka na decyzję. **Wniosek:** nowe budynki oceniać obok chaty i człowieka w tej samej skali, nie w osobnych kadrach.
+
 ## 2. Gdzie dokumentacja zawiodła
 
 - **Kierunki sprite'a a izometria.** Atlas z `directions=4` ma kierunki `s,w,n,e` i są to widoki *ortogonalne* (budynek „od frontu”). Budynek na
@@ -57,7 +69,16 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 
 ## 3. Rozszerzenia i koszt
 
-Dotąd **żadnego rozszerzenia generatora**. Wstępna lista tego, co wiemy, że trzeba będzie dopisać (szacunek S/M/L/XL, nie wykonane):
+Wykonane (gałąź Skills `nova-roma/generatory-franki`, commit `ef5c588`, jeszcze nie w `main`; razem 843 wiersze):
+
+| Rozszerzenie | Koszt (wiersze diffu) |
+|---|---|
+| `forge.gen.rural`: chata pod strzechą, wiata, rama do skór, stół oprawczy, grządka | 290 |
+| `forge.gen.chapel`: kamienny kościół z wieżą i apsydą | 227 |
+| `build_house`: ryglówka złączona, podbitka, schody, komin z przewodem | 204 |
+| materiał `straw_dry`, przykład `rural_yard.py`, testy, SPIS, właściciele plików | ok. 120 |
+
+Lista tego, co jeszcze trzeba będzie dopisać (szacunek S/M/L/XL, nie wykonane):
 
 | Rozszerzenie | Po co | Szacunek |
 |---|---|---|
@@ -72,7 +93,8 @@ Dotąd **żadnego rozszerzenia generatora**. Wstępna lista tego, co wiemy, że 
 ## 4. Różnice względem kanonu
 
 - Kanon Kuźni (AGENTS/PLAN): Godot jako silnik gier z 3D; generator rozwijany jako narzędzie, a zmiany generatora wracają do repo Skills po
-  odbiorze właściciela. Tu: ten sam kierunek (GLB + Godot), ale rozszerzenia powstają najpierw w tym repo i dopiero potem wracają.
+  odbiorze właściciela. Tu: ten sam kierunek (GLB + Godot); rozszerzenia generatora idą na osobną gałąź repo Skills, a do `main`
+  po odbiorze (kod Kuźni nie może trafić do publicznego repo gry).
 - Kanon: „bez warstw zgodności i wyjątków per przykład”. Zachowujemy: nowe budynki jako dane/generatory na wspólnym `Mesh/Scene`.
 - Kanon: Kuźnia ma pierwszeństwo jako generator, gra ustala zasady. Zachowujemy: logika Nova Roma jest napisana od nowa w GDScript,
   nie przez warstwę JS.

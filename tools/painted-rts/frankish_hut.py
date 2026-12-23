@@ -6,13 +6,13 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT.parent / "Skills" / "modern-pixel"))
+sys.path.insert(0, str(ROOT / "kuznia" / "asset-forge"))
 
-from mpx.camera import OrthoCamera
-from mpx.gen.architecture import build_house
-from mpx.render import render_scene
-from mpx.scene_glb import export_scene_glb
-from mpx.style import load_style
+from forge.camera import OrthoCamera
+from forge.gen.architecture import build_house
+from forge.render import render_scene
+from forge.scene_glb import export_scene_glb
+from forge.style import load_style
 
 
 def main():

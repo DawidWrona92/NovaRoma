@@ -6,16 +6,16 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT.parent / "Skills" / "modern-pixel"))
+sys.path.insert(0, str(ROOT / "kuznia" / "asset-forge"))
 
-from mpx.camera import OrthoCamera
-from mpx.gen.prop_library import prop_axe, prop_basket, prop_bed, prop_bucket, prop_shovel, prop_table
-from mpx.gen.props import build_stump_axe, build_wattle_fence, build_woodpile
-from mpx.gen.rural import build_hide_rack, build_processing_table, build_seedling_bed, build_thatched_hut, build_work_shelter
-from mpx.mesh import compose, rotate_y, rotate_z, translate
-from mpx.render import render_scene
-from mpx.scene import Scene
-from mpx.scene_glb import export_scene_glb
+from forge.camera import OrthoCamera
+from forge.gen.prop_library import prop_axe, prop_basket, prop_bed, prop_bucket, prop_shovel, prop_table
+from forge.gen.props import build_stump_axe, build_wattle_fence, build_woodpile
+from forge.gen.rural import build_hide_rack, build_processing_table, build_seedling_bed, build_thatched_hut, build_work_shelter
+from forge.mesh import compose, rotate_y, rotate_z, translate
+from forge.render import render_scene
+from forge.scene import Scene
+from forge.scene_glb import export_scene_glb
 
 BUILDERS = {
     "hide_rack": build_hide_rack, "seedling_bed": build_seedling_bed, "shelter": build_work_shelter,
