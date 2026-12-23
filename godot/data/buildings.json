@@ -1,0 +1,2204 @@
+{
+ "tile_m": 3.0,
+ "axes": "x east, z south, y up; the front of a model is +z",
+ "walls": {
+  "0": {
+   "model": "wall_post",
+   "yaw": 0
+  },
+  "1": {
+   "model": "wall_end",
+   "yaw": 0
+  },
+  "2": {
+   "model": "wall_end",
+   "yaw": 270
+  },
+  "3": {
+   "model": "wall_corner",
+   "yaw": 0
+  },
+  "4": {
+   "model": "wall_end",
+   "yaw": 180
+  },
+  "5": {
+   "model": "wall_straight",
+   "yaw": 0
+  },
+  "6": {
+   "model": "wall_corner",
+   "yaw": 270
+  },
+  "7": {
+   "model": "wall_tee",
+   "yaw": 0
+  },
+  "8": {
+   "model": "wall_end",
+   "yaw": 90
+  },
+  "9": {
+   "model": "wall_corner",
+   "yaw": 90
+  },
+  "10": {
+   "model": "wall_straight",
+   "yaw": 90
+  },
+  "11": {
+   "model": "wall_tee",
+   "yaw": 90
+  },
+  "12": {
+   "model": "wall_corner",
+   "yaw": 180
+  },
+  "13": {
+   "model": "wall_tee",
+   "yaw": 180
+  },
+  "14": {
+   "model": "wall_tee",
+   "yaw": 270
+  },
+  "15": {
+   "model": "wall_cross",
+   "yaw": 0
+  }
+ },
+ "nations": {
+  "franks": {
+   "keep": {
+    "name": "Dwór",
+    "tiles": [
+     4,
+     4
+    ],
+    "entrance": [
+     -0.37,
+     -0.8
+    ],
+    "size_m": [
+     11.52,
+     7.12,
+     11.87
+    ],
+    "triangles": 31406,
+    "glb": "generated/buildings/franks/keep.glb"
+   },
+   "hut": {
+    "name": "Chata",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     0.0,
+     1.125
+    ],
+    "size_m": [
+     6.0,
+     6.48,
+     5.61
+    ],
+    "triangles": 4900,
+    "glb": "generated/buildings/franks/hut.glb"
+   },
+   "woodcutter": {
+    "name": "Chata drwala",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -0.6,
+     0.3
+    ],
+    "size_m": [
+     6.03,
+     4.44,
+     5.87
+    ],
+    "triangles": 4760,
+    "glb": "generated/buildings/franks/woodcutter.glb"
+   },
+   "forester": {
+    "name": "Leśniczówka",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -0.6,
+     0.3
+    ],
+    "size_m": [
+     5.79,
+     3.43,
+     5.72
+    ],
+    "triangles": 3854,
+    "glb": "generated/buildings/franks/forester.glb"
+   },
+   "sawmill": {
+    "name": "Tartak",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.38,
+     3.64,
+     6.11
+    ],
+    "triangles": 4036,
+    "glb": "generated/buildings/franks/sawmill.glb"
+   },
+   "hunter": {
+    "name": "Chata myśliwego",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.05,
+     0.9
+    ],
+    "size_m": [
+     6.26,
+     4.91,
+     5.85
+    ],
+    "triangles": 6529,
+    "glb": "generated/buildings/franks/hunter.glb"
+   },
+   "dairy": {
+    "name": "Mleczarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     0.0,
+     -1.0
+    ],
+    "size_m": [
+     5.58,
+     4.31,
+     8.96
+    ],
+    "triangles": 8761,
+    "glb": "generated/buildings/franks/dairy.glb"
+   },
+   "orchard": {
+    "name": "Sad",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.73,
+     2.96,
+     8.73
+    ],
+    "triangles": 29612,
+    "glb": "generated/buildings/franks/orchard.glb"
+   },
+   "watercarrier": {
+    "name": "Chata nosiwody",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     1.7,
+     0.0
+    ],
+    "size_m": [
+     5.74,
+     4.07,
+     5.82
+    ],
+    "triangles": 7680,
+    "glb": "generated/buildings/franks/watercarrier.glb"
+   },
+   "market": {
+    "name": "Targ",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.74,
+     3.15,
+     9.04
+    ],
+    "triangles": 9885,
+    "glb": "generated/buildings/franks/market.glb"
+   },
+   "store": {
+    "name": "Skład",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": [
+     0.0,
+     0.8
+    ],
+    "size_m": [
+     8.51,
+     4.58,
+     5.87
+    ],
+    "triangles": 11372,
+    "glb": "generated/buildings/franks/store.glb"
+   },
+   "temple": {
+    "name": "Kościół",
+    "tiles": [
+     4,
+     2
+    ],
+    "entrance": [
+     5.0,
+     0.0
+    ],
+    "size_m": [
+     11.92,
+     9.74,
+     5.47
+    ],
+    "triangles": 4814,
+    "glb": "generated/buildings/franks/temple.glb"
+   },
+   "settlement": {
+    "name": "Osada",
+    "tiles": [
+     4,
+     3
+    ],
+    "entrance": [
+     -2.4,
+     -0.2
+    ],
+    "size_m": [
+     11.6,
+     4.51,
+     8.68
+    ],
+    "triangles": 19728,
+    "glb": "generated/buildings/franks/settlement.glb"
+   },
+   "minestore": {
+    "name": "Skład górniczy",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.41,
+     3.36,
+     5.73
+    ],
+    "triangles": 8324,
+    "glb": "generated/buildings/franks/minestore.glb"
+   },
+   "timberstore": {
+    "name": "Skład drzewny",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.47,
+     3.23,
+     5.56
+    ],
+    "triangles": 3240,
+    "glb": "generated/buildings/franks/timberstore.glb"
+   },
+   "wall_post": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     -Infinity,
+     -Infinity,
+     -Infinity
+    ],
+    "triangles": 0,
+    "glb": "generated/buildings/franks/wall_post.glb"
+   },
+   "wall_end": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.32,
+     3.79,
+     2.33
+    ],
+    "triangles": 1080,
+    "glb": "generated/buildings/franks/wall_end.glb"
+   },
+   "wall_corner": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     2.33,
+     3.79,
+     2.33
+    ],
+    "triangles": 1116,
+    "glb": "generated/buildings/franks/wall_corner.glb"
+   },
+   "wall_straight": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     0.7,
+     2.82,
+     3.35
+    ],
+    "triangles": 72,
+    "glb": "generated/buildings/franks/wall_straight.glb"
+   },
+   "wall_tee": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     2.33,
+     3.79,
+     3.35
+    ],
+    "triangles": 1152,
+    "glb": "generated/buildings/franks/wall_tee.glb"
+   },
+   "wall_cross": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.35,
+     3.79,
+     3.35
+    ],
+    "triangles": 1188,
+    "glb": "generated/buildings/franks/wall_cross.glb"
+   },
+   "gate": {
+    "name": "Brama",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.0,
+     3.42,
+     0.76
+    ],
+    "triangles": 314,
+    "glb": "generated/buildings/franks/gate.glb"
+   },
+   "quarry": {
+    "name": "Kamieniołom",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.52,
+     2.85,
+     8.76
+    ],
+    "triangles": 5933,
+    "glb": "generated/buildings/franks/quarry.glb"
+   },
+   "farm": {
+    "name": "Farma",
+    "tiles": [
+     4,
+     3
+    ],
+    "entrance": [
+     -4.4,
+     -0.5
+    ],
+    "size_m": [
+     11.7,
+     4.71,
+     8.75
+    ],
+    "triangles": 31844,
+    "glb": "generated/buildings/franks/farm.glb"
+   },
+   "mill": {
+    "name": "Młyn",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     -3.0,
+     1.5
+    ],
+    "size_m": [
+     8.69,
+     5.41,
+     8.95
+    ],
+    "triangles": 10200,
+    "glb": "generated/buildings/franks/mill.glb"
+   },
+   "bakery": {
+    "name": "Piekarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     -1.6,
+     -0.8
+    ],
+    "size_m": [
+     5.74,
+     4.65,
+     9.14
+    ],
+    "triangles": 8105,
+    "glb": "generated/buildings/franks/bakery.glb"
+   },
+   "ironmine": {
+    "name": "Kopalnia żelaza",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.67,
+     2.83,
+     8.76
+    ],
+    "triangles": 13608,
+    "glb": "generated/buildings/franks/ironmine.glb"
+   },
+   "coalmine": {
+    "name": "Kopalnia węgla",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.67,
+     2.47,
+     8.75
+    ],
+    "triangles": 16708,
+    "glb": "generated/buildings/franks/coalmine.glb"
+   },
+   "smelter": {
+    "name": "Huta",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     -1.4,
+     -0.8
+    ],
+    "size_m": [
+     8.57,
+     4.4,
+     8.57
+    ],
+    "triangles": 13576,
+    "glb": "generated/buildings/franks/smelter.glb"
+   },
+   "toolforge": {
+    "name": "Kuźnia narzędzi",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     0.0,
+     -1.0
+    ],
+    "size_m": [
+     5.57,
+     4.28,
+     8.91
+    ],
+    "triangles": 7924,
+    "glb": "generated/buildings/franks/toolforge.glb"
+   },
+   "armory": {
+    "name": "Zbrojownia",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": [
+     -1.5,
+     0.7
+    ],
+    "size_m": [
+     8.68,
+     4.32,
+     5.77
+    ],
+    "triangles": 7128,
+    "glb": "generated/buildings/franks/armory.glb"
+   },
+   "vineyard": {
+    "name": "Winnica",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.54,
+     3.77,
+     8.98
+    ],
+    "triangles": 35292,
+    "glb": "generated/buildings/franks/vineyard.glb"
+   },
+   "winery": {
+    "name": "Winiarz",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     -1.3,
+     -0.8
+    ],
+    "size_m": [
+     5.37,
+     4.41,
+     9.01
+    ],
+    "triangles": 10460,
+    "glb": "generated/buildings/franks/winery.glb"
+   },
+   "barracks": {
+    "name": "Koszary",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     0.0,
+     -0.7
+    ],
+    "size_m": [
+     9.12,
+     4.89,
+     9.12
+    ],
+    "triangles": 15488,
+    "glb": "generated/buildings/franks/barracks.glb"
+   }
+  },
+  "saracens": {
+   "keep": {
+    "name": "Dwór",
+    "tiles": [
+     4,
+     4
+    ],
+    "entrance": [
+     0.0,
+     -2.3
+    ],
+    "size_m": [
+     12.05,
+     7.24,
+     12.03
+    ],
+    "triangles": 11010,
+    "glb": "generated/buildings/saracens/keep.glb"
+   },
+   "hut": {
+    "name": "Chata",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -0.9,
+     -0.1
+    ],
+    "size_m": [
+     6.0,
+     3.24,
+     5.92
+    ],
+    "triangles": 3756,
+    "glb": "generated/buildings/saracens/hut.glb"
+   },
+   "woodcutter": {
+    "name": "Chata drwala",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.2,
+     0.3
+    ],
+    "size_m": [
+     5.65,
+     3.04,
+     5.71
+    ],
+    "triangles": 2332,
+    "glb": "generated/buildings/saracens/woodcutter.glb"
+   },
+   "forester": {
+    "name": "Leśniczówka",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.4,
+     0.3
+    ],
+    "size_m": [
+     5.68,
+     3.07,
+     5.62
+    ],
+    "triangles": 4254,
+    "glb": "generated/buildings/saracens/forester.glb"
+   },
+   "sawmill": {
+    "name": "Tartak",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.43,
+     3.03,
+     6.05
+    ],
+    "triangles": 4140,
+    "glb": "generated/buildings/saracens/sawmill.glb"
+   },
+   "hunter": {
+    "name": "Chata myśliwego",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.1,
+     0.5
+    ],
+    "size_m": [
+     5.58,
+     3.04,
+     5.69
+    ],
+    "triangles": 2121,
+    "glb": "generated/buildings/saracens/hunter.glb"
+   },
+   "dairy": {
+    "name": "Mleczarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     0.0,
+     -1.0
+    ],
+    "size_m": [
+     5.8,
+     2.94,
+     8.82
+    ],
+    "triangles": 3173,
+    "glb": "generated/buildings/saracens/dairy.glb"
+   },
+   "orchard": {
+    "name": "Sad",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     9.0,
+     2.9,
+     9.0
+    ],
+    "triangles": 26592,
+    "glb": "generated/buildings/saracens/orchard.glb"
+   },
+   "watercarrier": {
+    "name": "Chata nosiwody",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     1.7,
+     0.0
+    ],
+    "size_m": [
+     5.51,
+     3.42,
+     5.6
+    ],
+    "triangles": 4876,
+    "glb": "generated/buildings/saracens/watercarrier.glb"
+   },
+   "market": {
+    "name": "Targ",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.83,
+     3.15,
+     9.04
+    ],
+    "triangles": 9853,
+    "glb": "generated/buildings/saracens/market.glb"
+   },
+   "store": {
+    "name": "Skład",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": [
+     0.0,
+     0.8
+    ],
+    "size_m": [
+     8.56,
+     3.35,
+     5.51
+    ],
+    "triangles": 4310,
+    "glb": "generated/buildings/saracens/store.glb"
+   },
+   "temple": {
+    "name": "Meczet",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.57,
+     8.26,
+     8.79
+    ],
+    "triangles": 4144,
+    "glb": "generated/buildings/saracens/temple.glb"
+   },
+   "settlement": {
+    "name": "Osada",
+    "tiles": [
+     4,
+     3
+    ],
+    "entrance": [
+     -2.4,
+     -0.2
+    ],
+    "size_m": [
+     11.63,
+     3.42,
+     8.67
+    ],
+    "triangles": 6132,
+    "glb": "generated/buildings/saracens/settlement.glb"
+   },
+   "minestore": {
+    "name": "Skład górniczy",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.51,
+     2.72,
+     5.67
+    ],
+    "triangles": 8464,
+    "glb": "generated/buildings/saracens/minestore.glb"
+   },
+   "timberstore": {
+    "name": "Skład drzewny",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.47,
+     2.61,
+     5.55
+    ],
+    "triangles": 3368,
+    "glb": "generated/buildings/saracens/timberstore.glb"
+   },
+   "wall_post": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     -Infinity,
+     -Infinity,
+     -Infinity
+    ],
+    "triangles": 0,
+    "glb": "generated/buildings/saracens/wall_post.glb"
+   },
+   "wall_end": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.32,
+     3.79,
+     2.33
+    ],
+    "triangles": 216,
+    "glb": "generated/buildings/saracens/wall_end.glb"
+   },
+   "wall_corner": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     2.33,
+     3.79,
+     2.33
+    ],
+    "triangles": 252,
+    "glb": "generated/buildings/saracens/wall_corner.glb"
+   },
+   "wall_straight": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     0.7,
+     2.82,
+     3.35
+    ],
+    "triangles": 72,
+    "glb": "generated/buildings/saracens/wall_straight.glb"
+   },
+   "wall_tee": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     2.33,
+     3.79,
+     3.35
+    ],
+    "triangles": 288,
+    "glb": "generated/buildings/saracens/wall_tee.glb"
+   },
+   "wall_cross": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.35,
+     3.79,
+     3.35
+    ],
+    "triangles": 324,
+    "glb": "generated/buildings/saracens/wall_cross.glb"
+   },
+   "gate": {
+    "name": "Brama",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.0,
+     3.42,
+     0.76
+    ],
+    "triangles": 314,
+    "glb": "generated/buildings/saracens/gate.glb"
+   },
+   "claypit": {
+    "name": "Glinianka",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     2.8,
+     -0.9
+    ],
+    "size_m": [
+     8.31,
+     2.82,
+     8.57
+    ],
+    "triangles": 5456,
+    "glb": "generated/buildings/saracens/claypit.glb"
+   },
+   "dategrove": {
+    "name": "Gaj daktylowy",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     9.0,
+     4.96,
+     9.0
+    ],
+    "triangles": 12592,
+    "glb": "generated/buildings/saracens/dategrove.glb"
+   },
+   "incensewood": {
+    "name": "Las kadzidlany",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.57,
+     3.1,
+     8.51
+    ],
+    "triangles": 14660,
+    "glb": "generated/buildings/saracens/incensewood.glb"
+   },
+   "incense": {
+    "name": "Wytwórnia kadzidła",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     -1.1,
+     -1.0
+    ],
+    "size_m": [
+     5.56,
+     2.94,
+     8.7
+    ],
+    "triangles": 4077,
+    "glb": "generated/buildings/saracens/incense.glb"
+   },
+   "cotton": {
+    "name": "Plantacja bawełny",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     2.7,
+     4.2
+    ],
+    "size_m": [
+     8.74,
+     2.76,
+     8.8
+    ],
+    "triangles": 40252,
+    "glb": "generated/buildings/saracens/cotton.glb"
+   },
+   "weaver": {
+    "name": "Tkalnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     -1.35,
+     -1.2
+    ],
+    "size_m": [
+     5.44,
+     2.94,
+     8.71
+    ],
+    "triangles": 4136,
+    "glb": "generated/buildings/saracens/weaver.glb"
+   },
+   "pottery": {
+    "name": "Garncarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     -1.45,
+     -1.2
+    ],
+    "size_m": [
+     5.65,
+     2.94,
+     8.69
+    ],
+    "triangles": 3761,
+    "glb": "generated/buildings/saracens/pottery.glb"
+   },
+   "qanat": {
+    "name": "Qanat",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.71,
+     2.98,
+     5.53
+    ],
+    "triangles": 4508,
+    "glb": "generated/buildings/saracens/qanat.glb"
+   },
+   "bathhouse": {
+    "name": "Łaźnia",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     -1.75,
+     1.5
+    ],
+    "size_m": [
+     8.6,
+     4.67,
+     8.51
+    ],
+    "triangles": 5182,
+    "glb": "generated/buildings/saracens/bathhouse.glb"
+   },
+   "caravanserai": {
+    "name": "Karawanseraj",
+    "tiles": [
+     4,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     12.51,
+     4.69,
+     9.1
+    ],
+    "triangles": 4266,
+    "glb": "generated/buildings/saracens/caravanserai.glb"
+   },
+   "guardpost": {
+    "name": "Strażnica",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -0.4,
+     0.15
+    ],
+    "size_m": [
+     5.57,
+     7.63,
+     5.58
+    ],
+    "triangles": 2264,
+    "glb": "generated/buildings/saracens/guardpost.glb"
+   }
+  },
+  "vikings": {
+   "keep": {
+    "name": "Dwór",
+    "tiles": [
+     4,
+     4
+    ],
+    "entrance": [
+     -0.7,
+     -0.6
+    ],
+    "size_m": [
+     12.09,
+     5.78,
+     11.74
+    ],
+    "triangles": 28672,
+    "glb": "generated/buildings/vikings/keep.glb"
+   },
+   "hut": {
+    "name": "Chata",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -0.95,
+     0.8
+    ],
+    "size_m": [
+     6.04,
+     4.33,
+     5.87
+    ],
+    "triangles": 16664,
+    "glb": "generated/buildings/vikings/hut.glb"
+   },
+   "woodcutter": {
+    "name": "Chata drwala",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.2,
+     0.3
+    ],
+    "size_m": [
+     6.07,
+     3.95,
+     5.94
+    ],
+    "triangles": 16044,
+    "glb": "generated/buildings/vikings/woodcutter.glb"
+   },
+   "forester": {
+    "name": "Leśniczówka",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.4,
+     0.3
+    ],
+    "size_m": [
+     5.78,
+     3.98,
+     5.91
+    ],
+    "triangles": 16794,
+    "glb": "generated/buildings/vikings/forester.glb"
+   },
+   "sawmill": {
+    "name": "Tartak",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.51,
+     3.84,
+     6.11
+    ],
+    "triangles": 6568,
+    "glb": "generated/buildings/vikings/sawmill.glb"
+   },
+   "hunter": {
+    "name": "Chata myśliwego",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.1,
+     0.5
+    ],
+    "size_m": [
+     5.84,
+     4.05,
+     5.96
+    ],
+    "triangles": 14653,
+    "glb": "generated/buildings/vikings/hunter.glb"
+   },
+   "dairy": {
+    "name": "Mleczarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     0.0,
+     -1.0
+    ],
+    "size_m": [
+     5.58,
+     3.94,
+     8.99
+    ],
+    "triangles": 6549,
+    "glb": "generated/buildings/vikings/dairy.glb"
+   },
+   "orchard": {
+    "name": "Sad",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.74,
+     2.99,
+     8.72
+    ],
+    "triangles": 27360,
+    "glb": "generated/buildings/vikings/orchard.glb"
+   },
+   "watercarrier": {
+    "name": "Chata nosiwody",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     1.7,
+     0.0
+    ],
+    "size_m": [
+     5.7,
+     3.75,
+     5.83
+    ],
+    "triangles": 14292,
+    "glb": "generated/buildings/vikings/watercarrier.glb"
+   },
+   "market": {
+    "name": "Targ",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.85,
+     3.15,
+     9.04
+    ],
+    "triangles": 9409,
+    "glb": "generated/buildings/vikings/market.glb"
+   },
+   "store": {
+    "name": "Skład",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": [
+     0.0,
+     0.8
+    ],
+    "size_m": [
+     8.53,
+     4.24,
+     5.9
+    ],
+    "triangles": 8888,
+    "glb": "generated/buildings/vikings/store.glb"
+   },
+   "temple": {
+    "name": "Świątynia",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     2.1,
+     0.0
+    ],
+    "size_m": [
+     8.57,
+     7.93,
+     8.38
+    ],
+    "triangles": 13282,
+    "glb": "generated/buildings/vikings/temple.glb"
+   },
+   "settlement": {
+    "name": "Osada",
+    "tiles": [
+     4,
+     3
+    ],
+    "entrance": [
+     -2.4,
+     -0.2
+    ],
+    "size_m": [
+     11.59,
+     4.61,
+     8.73
+    ],
+    "triangles": 32240,
+    "glb": "generated/buildings/vikings/settlement.glb"
+   },
+   "minestore": {
+    "name": "Skład górniczy",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.53,
+     3.54,
+     5.84
+    ],
+    "triangles": 11060,
+    "glb": "generated/buildings/vikings/minestore.glb"
+   },
+   "timberstore": {
+    "name": "Skład drzewny",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.44,
+     3.43,
+     5.64
+    ],
+    "triangles": 5820,
+    "glb": "generated/buildings/vikings/timberstore.glb"
+   },
+   "wall_post": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.39,
+     2.64,
+     1.44
+    ],
+    "triangles": 720,
+    "glb": "generated/buildings/vikings/wall_post.glb"
+   },
+   "wall_end": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     0.5,
+     3.51,
+     1.91
+    ],
+    "triangles": 356,
+    "glb": "generated/buildings/vikings/wall_end.glb"
+   },
+   "wall_corner": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.89,
+     3.51,
+     1.87
+    ],
+    "triangles": 632,
+    "glb": "generated/buildings/vikings/wall_corner.glb"
+   },
+   "wall_straight": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     0.5,
+     2.59,
+     3.34
+    ],
+    "triangles": 552,
+    "glb": "generated/buildings/vikings/wall_straight.glb"
+   },
+   "wall_tee": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.93,
+     3.51,
+     3.38
+    ],
+    "triangles": 908,
+    "glb": "generated/buildings/vikings/wall_tee.glb"
+   },
+   "wall_cross": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.31,
+     3.51,
+     3.3
+    ],
+    "triangles": 1184,
+    "glb": "generated/buildings/vikings/wall_cross.glb"
+   },
+   "gate": {
+    "name": "Brama",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.29,
+     3.46,
+     0.41
+    ],
+    "triangles": 276,
+    "glb": "generated/buildings/vikings/gate.glb"
+   },
+   "fisherhut": {
+    "name": "Chata rybaka",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.5,
+     0.0
+    ],
+    "size_m": [
+     5.9,
+     3.75,
+     6.08
+    ],
+    "triangles": 7096,
+    "glb": "generated/buildings/vikings/fisherhut.glb"
+   },
+   "peatmine": {
+    "name": "Kopalnia darniowa",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     3.2,
+     -0.6
+    ],
+    "size_m": [
+     8.83,
+     3.64,
+     8.5
+    ],
+    "triangles": 19408,
+    "glb": "generated/buildings/vikings/peatmine.glb"
+   },
+   "charburner": {
+    "name": "Wypalarka węgla",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     3.3,
+     1.4
+    ],
+    "size_m": [
+     8.84,
+     3.36,
+     8.5
+    ],
+    "triangles": 11100,
+    "glb": "generated/buildings/vikings/charburner.glb"
+   },
+   "mead": {
+    "name": "Miodosytnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     1.1,
+     -0.7
+    ],
+    "size_m": [
+     5.5,
+     4.76,
+     8.89
+    ],
+    "triangles": 11408,
+    "glb": "generated/buildings/vikings/mead.glb"
+   },
+   "dock": {
+    "name": "Przystań",
+    "tiles": [
+     4,
+     2
+    ],
+    "entrance": [
+     -4.8,
+     0.4
+    ],
+    "size_m": [
+     11.91,
+     3.87,
+     5.85
+    ],
+    "triangles": 7020,
+    "glb": "generated/buildings/vikings/dock.glb"
+   },
+   "smelter": {
+    "name": "Huta",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     -1.4,
+     -0.8
+    ],
+    "size_m": [
+     8.58,
+     3.99,
+     8.55
+    ],
+    "triangles": 23388,
+    "glb": "generated/buildings/vikings/smelter.glb"
+   },
+   "toolforge": {
+    "name": "Kuźnia narzędzi",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     0.0,
+     -1.0
+    ],
+    "size_m": [
+     5.55,
+     3.86,
+     9.01
+    ],
+    "triangles": 8672,
+    "glb": "generated/buildings/vikings/toolforge.glb"
+   },
+   "armory": {
+    "name": "Zbrojownia",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": [
+     -1.5,
+     0.7
+    ],
+    "size_m": [
+     8.59,
+     5.05,
+     5.79
+    ],
+    "triangles": 8004,
+    "glb": "generated/buildings/vikings/armory.glb"
+   },
+   "ship": {
+    "name": "Okręt",
+    "tiles": [
+     4,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     11.33,
+     6.6,
+     4.7
+    ],
+    "triangles": 3132,
+    "glb": "generated/buildings/vikings/ship.glb"
+   }
+  },
+  "slavs": {
+   "keep": {
+    "name": "Dwór",
+    "tiles": [
+     4,
+     4
+    ],
+    "entrance": [
+     -0.95,
+     -0.4
+    ],
+    "size_m": [
+     11.82,
+     7.8,
+     11.82
+    ],
+    "triangles": 30634,
+    "glb": "generated/buildings/slavs/keep.glb"
+   },
+   "hut": {
+    "name": "Chata",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     0.6,
+     0.8
+    ],
+    "size_m": [
+     5.5,
+     4.22,
+     5.92
+    ],
+    "triangles": 8608,
+    "glb": "generated/buildings/slavs/hut.glb"
+   },
+   "woodcutter": {
+    "name": "Chata drwala",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.2,
+     0.3
+    ],
+    "size_m": [
+     6.03,
+     4.07,
+     6.02
+    ],
+    "triangles": 7580,
+    "glb": "generated/buildings/slavs/woodcutter.glb"
+   },
+   "forester": {
+    "name": "Leśniczówka",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.4,
+     0.3
+    ],
+    "size_m": [
+     5.81,
+     4.1,
+     6.02
+    ],
+    "triangles": 9618,
+    "glb": "generated/buildings/slavs/forester.glb"
+   },
+   "sawmill": {
+    "name": "Tartak",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.52,
+     3.64,
+     6.06
+    ],
+    "triangles": 4036,
+    "glb": "generated/buildings/slavs/sawmill.glb"
+   },
+   "hunter": {
+    "name": "Chata myśliwego",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.1,
+     0.5
+    ],
+    "size_m": [
+     5.9,
+     4.18,
+     5.97
+    ],
+    "triangles": 7189,
+    "glb": "generated/buildings/slavs/hunter.glb"
+   },
+   "dairy": {
+    "name": "Mleczarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     0.0,
+     -1.0
+    ],
+    "size_m": [
+     5.55,
+     4.38,
+     9.03
+    ],
+    "triangles": 9869,
+    "glb": "generated/buildings/slavs/dairy.glb"
+   },
+   "orchard": {
+    "name": "Sad",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.73,
+     2.95,
+     8.73
+    ],
+    "triangles": 29612,
+    "glb": "generated/buildings/slavs/orchard.glb"
+   },
+   "watercarrier": {
+    "name": "Chata nosiwody",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     1.7,
+     0.0
+    ],
+    "size_m": [
+     5.73,
+     3.86,
+     5.91
+    ],
+    "triangles": 9112,
+    "glb": "generated/buildings/slavs/watercarrier.glb"
+   },
+   "market": {
+    "name": "Targ",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.81,
+     3.15,
+     9.04
+    ],
+    "triangles": 9393,
+    "glb": "generated/buildings/slavs/market.glb"
+   },
+   "store": {
+    "name": "Skład",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": [
+     0.0,
+     0.8
+    ],
+    "size_m": [
+     8.54,
+     4.75,
+     5.88
+    ],
+    "triangles": 11408,
+    "glb": "generated/buildings/slavs/store.glb"
+   },
+   "temple": {
+    "name": "Kapliczka",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.86,
+     4.27,
+     8.84
+    ],
+    "triangles": 6884,
+    "glb": "generated/buildings/slavs/temple.glb"
+   },
+   "settlement": {
+    "name": "Osada",
+    "tiles": [
+     4,
+     3
+    ],
+    "entrance": [
+     -2.4,
+     -0.2
+    ],
+    "size_m": [
+     11.54,
+     4.88,
+     8.74
+    ],
+    "triangles": 23836,
+    "glb": "generated/buildings/slavs/settlement.glb"
+   },
+   "minestore": {
+    "name": "Skład górniczy",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.5,
+     3.32,
+     5.69
+    ],
+    "triangles": 8324,
+    "glb": "generated/buildings/slavs/minestore.glb"
+   },
+   "timberstore": {
+    "name": "Skład drzewny",
+    "tiles": [
+     3,
+     2
+    ],
+    "entrance": null,
+    "size_m": [
+     8.36,
+     3.23,
+     5.58
+    ],
+    "triangles": 3240,
+    "glb": "generated/buildings/slavs/timberstore.glb"
+   },
+   "wall_post": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.37,
+     2.95,
+     1.49
+    ],
+    "triangles": 720,
+    "glb": "generated/buildings/slavs/wall_post.glb"
+   },
+   "wall_end": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     0.56,
+     3.81,
+     1.89
+    ],
+    "triangles": 356,
+    "glb": "generated/buildings/slavs/wall_end.glb"
+   },
+   "wall_corner": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.91,
+     3.81,
+     1.87
+    ],
+    "triangles": 632,
+    "glb": "generated/buildings/slavs/wall_corner.glb"
+   },
+   "wall_straight": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     0.45,
+     2.94,
+     3.28
+    ],
+    "triangles": 552,
+    "glb": "generated/buildings/slavs/wall_straight.glb"
+   },
+   "wall_tee": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     1.94,
+     3.81,
+     3.42
+    ],
+    "triangles": 908,
+    "glb": "generated/buildings/slavs/wall_tee.glb"
+   },
+   "wall_cross": {
+    "name": "Mur",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.47,
+     3.81,
+     3.34
+    ],
+    "triangles": 1184,
+    "glb": "generated/buildings/slavs/wall_cross.glb"
+   },
+   "gate": {
+    "name": "Brama",
+    "tiles": [
+     1,
+     1
+    ],
+    "entrance": null,
+    "size_m": [
+     3.36,
+     3.76,
+     0.46
+    ],
+    "triangles": 276,
+    "glb": "generated/buildings/slavs/gate.glb"
+   },
+   "gatherer": {
+    "name": "Chata zbieracza",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.35,
+     0.3
+    ],
+    "size_m": [
+     5.76,
+     4.07,
+     6.04
+    ],
+    "triangles": 9445,
+    "glb": "generated/buildings/slavs/gatherer.glb"
+   },
+   "field": {
+    "name": "Pole stałe",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": null,
+    "size_m": [
+     8.74,
+     2.65,
+     8.72
+    ],
+    "triangles": 41344,
+    "glb": "generated/buildings/slavs/field.glb"
+   },
+   "kasha": {
+    "name": "Kaszarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     -1.1,
+     -0.7
+    ],
+    "size_m": [
+     5.49,
+     4.45,
+     8.91
+    ],
+    "triangles": 8140,
+    "glb": "generated/buildings/slavs/kasha.glb"
+   },
+   "bartnik": {
+    "name": "Barć",
+    "tiles": [
+     3,
+     3
+    ],
+    "entrance": [
+     0.5,
+     3.8
+    ],
+    "size_m": [
+     8.82,
+     4.29,
+     8.72
+    ],
+    "triangles": 11662,
+    "glb": "generated/buildings/slavs/bartnik.glb"
+   },
+   "waxery": {
+    "name": "Woskarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     1.1,
+     -0.7
+    ],
+    "size_m": [
+     5.55,
+     4.45,
+     8.91
+    ],
+    "triangles": 9697,
+    "glb": "generated/buildings/slavs/waxery.glb"
+   },
+   "trapper": {
+    "name": "Chata łowcy futer",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.35,
+     0.3
+    ],
+    "size_m": [
+     5.79,
+     4.1,
+     6.0
+    ],
+    "triangles": 6617,
+    "glb": "generated/buildings/slavs/trapper.glb"
+   },
+   "tannery": {
+    "name": "Garbarnia",
+    "tiles": [
+     2,
+     3
+    ],
+    "entrance": [
+     -1.45,
+     -0.9
+    ],
+    "size_m": [
+     5.42,
+     4.35,
+     8.84
+    ],
+    "triangles": 8016,
+    "glb": "generated/buildings/slavs/tannery.glb"
+   },
+   "sauna": {
+    "name": "Bania",
+    "tiles": [
+     2,
+     2
+    ],
+    "entrance": [
+     -1.05,
+     0.3
+    ],
+    "size_m": [
+     5.62,
+     3.36,
+     6.23
+    ],
+    "triangles": 7600,
+    "glb": "generated/buildings/slavs/sauna.glb"
+   }
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "franks": {
+    "vars": {"ground": "ground:7a6244", "fence": "fence", "cloth_a": "cloth_red", "cloth_b": "cloth_blue", "cloth_c": "cloth_ochre", "emblem": "red"},
+    "presets": {
+      "house": {"type": "house", "walls": "frame", "cover": "thatch", "pitch": 46, "h": 2.2, "overhang": 0.4},
+      "shop": {"type": "house", "walls": "plank", "cover": "shingle", "pitch": 45, "h": 2.4},
+      "stone": {"type": "house", "walls": "stone", "cover": "shingle", "cover_material": "shingle_wood:5c6470", "pitch": 42, "h": 3.0, "arched": true},
+      "store_house": {"type": "house", "walls": "plank", "cover": "shingle", "pitch": 45, "h": 2.6},
+      "shed": {"type": "shed", "kind": "lean"},
+      "fence": {"type": "fence", "height": 0.95},
+      "ground": {"type": "patch", "material": "ground:7a6244"},
+      "tree": {"type": "orchard_tree", "fruit": "cloth_red"}
+    }
+  },
+  "saracens": {"moisture": 0.0, 
+    "vars": {"ground": "ground:b79a6a", "cloth_a": "cloth_red", "cloth_b": "cloth_blue", "cloth_c": "cloth_ochre", "emblem": "blue"},
+    "presets": {
+      "house": {"type": "house", "walls": "mud", "roof": "flat", "h": 2.6, "arched": true, "beam_ends": true},
+      "shop": {"type": "house", "walls": "mud", "roof": "flat", "h": 2.5, "arched": true, "beam_ends": true},
+      "stone": {"type": "house", "walls": "mud", "wall_material": "plaster:d8bf92", "roof": "flat", "h": 3.2, "arched": true, "crenels": true},
+      "store_house": {"type": "house", "walls": "mud", "roof": "vault", "h": 2.4, "arched": true},
+      "shed": {"type": "shed", "kind": "awning", "cloth": "reed"},
+      "fence": {"type": "curtain", "walls": "mud", "h": 0.9, "thick": 0.28, "crenels": false},
+      "ground": {"type": "patch", "material": "ground:b79a6a"},
+      "tree": {"type": "orchard_tree", "fruit": "cloth:d9861c", "foliage": "foliage:6f7f3a"}
+    }
+  },
+  "vikings": {
+    "vars": {"ground": "ground:6e5a40", "cloth_a": "cloth_red", "cloth_b": "cloth_blue", "cloth_c": "cloth_ochre", "emblem": "red"},
+    "presets": {
+      "house": {"type": "house", "walls": "wattle", "cover": "thatch", "pitch": 45, "h": 1.8, "bargeboards": "crossed"},
+      "shop": {"type": "house", "walls": "stave", "cover": "turf", "pitch": 40, "h": 1.9, "bargeboards": "crossed"},
+      "stone": {"type": "house", "walls": "stave", "cover": "shingle", "pitch": 48, "h": 2.5, "bargeboards": "crossed"},
+      "store_house": {"type": "house", "walls": "plank", "cover": "turf", "pitch": 40, "h": 2.2, "bargeboards": "crossed"},
+      "shed": {"type": "shed", "kind": "gable"},
+      "fence": {"type": "rail", "height": 0.95},
+      "ground": {"type": "patch", "material": "ground:6e5a40"},
+      "tree": {"type": "orchard_tree", "fruit": "cloth:b8422a"}
+    }
+  },
+  "slavs": {
+    "vars": {"ground": "ground:745f42", "cloth_a": "cloth_red", "cloth_b": "cloth_linen_travel", "cloth_c": "cloth_ochre", "emblem": "red"},
+    "presets": {
+      "house": {"type": "house", "walls": "log", "cover": "thatch", "pitch": 47, "h": 1.8, "overhang": 0.45, "bargeboards": "crossed"},
+      "shop": {"type": "house", "walls": "log", "cover": "reed", "pitch": 45, "h": 2.1, "overhang": 0.45, "bargeboards": "crossed"},
+      "stone": {"type": "house", "walls": "log", "cover": "shingle", "pitch": 48, "h": 2.8, "bargeboards": "crossed"},
+      "store_house": {"type": "house", "walls": "plank", "cover": "shingle", "pitch": 45, "h": 2.4, "bargeboards": "crossed"},
+      "shed": {"type": "shed", "kind": "lean"},
+      "fence": {"type": "fence", "height": 1.0},
+      "ground": {"type": "patch", "material": "ground:745f42"},
+      "tree": {"type": "orchard_tree", "fruit": "cloth:5a2a6a"}
+    }
+  }
+}

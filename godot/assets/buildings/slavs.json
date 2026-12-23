@@ -1,0 +1,120 @@
+{
+  "keep": {"note": "Gród książęcy: wał drewniano-ziemny z palisadą i bramą, dwór zrębowy i wieża strażnicza.", "items": [
+    {"preset": "ground", "w": 11.4, "d": 11.4},
+    {"type": "curtain", "points": [[-5.3, -5.3], [5.3, -5.3], [5.3, 5.3], [-5.3, 5.3], [-5.3, -5.3]], "h": 1.4, "thick": 1.1, "walls": "log", "crenels": false, "gate_at": 2, "gate_width": 2.2},
+    {"type": "palisade", "points": [[-1.6, 5.3], [-5.3, 5.3], [-5.3, -5.3], [5.3, -5.3], [5.3, 5.3], [1.6, 5.3]], "height": 2.6},
+    {"preset": "stone", "w": 6.6, "d": 4.0, "h": 3.0, "at": [-0.8, -2.4], "doors": [{"side": "front", "u": -0.15, "width": 1.2, "height": 2.0}], "windows": [{"side": "front", "u": -2.1, "sill": 1.3}, {"side": "front", "u": 1.9, "sill": 1.3}], "smoke_hole": true, "main": true},
+    {"type": "tower", "w": 2.0, "h": 4.6, "at": [3.6, -3.4], "walls": "log", "top": "open", "cover": "shingle"},
+    {"preset": "house", "w": 2.8, "d": 2.4, "at": [-3.3, 1.8], "turn": 90},
+    {"preset": "store_house", "w": 3.0, "d": 2.4, "h": 2.0, "at": [3.3, 1.8], "turn": -90},
+    {"type": "idol", "at": [0.0, 1.4], "h": 2.2},
+    {"type": "banner", "at": [-1.5, 5.6], "cloth": "red", "h": 3.4},
+    {"type": "banner", "at": [1.5, 5.6], "cloth": "red", "h": 3.4},
+    {"type": "weapon_rack", "at": [1.9, 3.6], "w": 1.8}
+  ]},
+  "hut": {"note": "Chata zrębowa (lekko zagłębiona półziemianka) pod strzechą.", "items": [
+    {"preset": "ground", "w": 5.6, "d": 5.6},
+    {"preset": "house", "w": 4.2, "d": 3.4, "h": 1.7, "at": [0.0, -0.9], "doors": [{"side": "front", "u": 0.6, "width": 0.9, "height": 1.55}], "smoke_hole": true, "main": true},
+    {"preset": "fence", "points": [[-2.7, 0.9], [-2.7, 2.7], [-0.8, 2.7]]},
+    {"type": "woodpile", "at": [-1.6, 1.4], "cols": 6, "rows": 4, "with_roof": false},
+    {"type": "jars", "at": [1.9, 1.3], "n": 4, "spread": 0.9, "material": "plaster:6a5040", "tall": false},
+    {"type": "prop", "name": "bench", "at": [-0.4, 1.2]},
+    {"type": "seedbed", "at": [1.4, 2.3], "width": 1.9, "depth": 0.9, "columns": 4}
+  ]},
+  "temple": {"note": "Kontyna (Groß Raden): ogrodzony krąg z rzeźbionymi słupami i czterotwarzowym posągiem.", "items": [
+    {"preset": "ground", "w": 8.6, "d": 8.6},
+    {"type": "idol", "h": 3.6, "at": [0, -0.6]},
+    {"type": "idol", "h": 1.8, "at": [-3.6, -0.6], "turn": 90, "faces": 1, "seed": 2},
+    {"type": "idol", "h": 1.8, "at": [3.6, -0.6], "turn": -90, "faces": 1, "seed": 3},
+    {"type": "idol", "h": 1.8, "at": [-2.6, -3.2], "turn": 45, "faces": 1, "seed": 4},
+    {"type": "idol", "h": 1.8, "at": [2.6, -3.2], "turn": -45, "faces": 1, "seed": 5},
+    {"type": "idol", "h": 1.8, "at": [0, -4.0], "faces": 1, "seed": 6},
+    {"type": "idol", "h": 1.8, "at": [-2.8, 2.2], "turn": 120, "faces": 1, "seed": 7},
+    {"type": "idol", "h": 1.8, "at": [2.8, 2.2], "turn": -120, "faces": 1, "seed": 8},
+    {"type": "palisade", "points": [[-1.1, 4.2], [-4.2, 3.0], [-4.2, -3.0], [-2.6, -4.2], [2.6, -4.2], [4.2, -3.0], [4.2, 3.0], [1.1, 4.2]], "height": 1.1},
+    {"type": "campfire", "at": [0, 1.4]}
+  ]},
+  "gatherer": {"note": "Chata zbieracza: suszące się zioła, kosze z grzybami i jagodami.", "items": [
+    {"preset": "ground", "w": 5.6, "d": 5.6},
+    {"preset": "house", "w": 3.6, "d": 3.0, "at": [-0.8, -1.2], "doors": [{"side": "front", "u": -0.55, "width": 0.9, "height": 1.55}], "main": true},
+    {"type": "prop", "name": "dryingrack", "variant": "herbs", "at": [1.8, 0.4], "turn": -90},
+    {"type": "prop", "name": "dryingrack", "variant": "herbs", "at": [1.1, 2.0]},
+    {"type": "prop", "name": "basket", "variant": "deep", "at": [-0.3, 1.4]},
+    {"type": "prop", "name": "basket", "variant": "shallow", "at": [-1.0, 1.9]},
+    {"type": "prop", "name": "basket", "variant": "deep", "at": [-1.8, 1.3]},
+    {"type": "table", "at": [-1.8, 2.4]}
+  ]},
+  "field": {"note": "Pole prosa i żyta z żerdziowym ogrodzeniem, snopki i szopka.", "items": [
+    {"preset": "ground", "w": 8.6, "d": 8.6},
+    {"type": "crop", "kind": "millet", "at": [-2.0, -0.9], "w": 4.0, "d": 6.4},
+    {"type": "crop", "kind": "wheat", "at": [2.2, -0.9], "w": 3.8, "d": 6.4},
+    {"type": "rail", "points": [[-0.9, 4.3], [-4.3, 4.3], [-4.3, -4.3], [4.3, -4.3], [4.3, 4.3], [0.9, 4.3]], "height": 0.9},
+    {"type": "mound", "at": [-2.8, 3.3], "r": 0.55, "h": 1.0, "material": "straw_dry"},
+    {"type": "mound", "at": [-1.5, 3.4], "r": 0.5, "h": 0.9, "material": "straw_dry"},
+    {"type": "shelter", "at": [2.5, 3.2], "width": 2.2, "depth": 1.4, "eave": 1.8, "ridge": 2.3},
+    {"type": "prop", "name": "pitchfork", "at": [0.6, 3.3]}
+  ]},
+  "kasha": {"note": "Kaszarnia: żarna, stępy, piec do prażenia i worki.", "items": [
+    {"preset": "ground", "w": 5.6, "d": 8.6},
+    {"preset": "shop", "w": 4.2, "d": 3.4, "at": [0, -2.4], "doors": [{"side": "front", "u": -1.1, "width": 0.95, "height": 1.7}], "smoke_hole": true, "main": true},
+    {"type": "shelter", "at": [0.4, 1.0], "width": 3.6, "depth": 2.4, "eave": 2.2, "ridge": 2.9},
+    {"type": "animal_mill", "at": [-0.3, 1.0], "r": 0.45},
+    {"type": "vat", "at": [1.8, 0.8], "r": 0.28, "h": 0.7, "liquid": "straw_dry:d9b253"},
+    {"type": "oven", "r": 0.55, "at": [1.6, 3.2]},
+    {"type": "prop", "name": "sack", "variant": "grain", "at": [-1.8, 2.7]},
+    {"type": "prop", "name": "sack", "variant": "grain", "at": [-1.3, 3.1]},
+    {"type": "prop", "name": "sack", "variant": "grain", "at": [-2.1, 3.3]}
+  ]},
+  "bartnik": {"note": "Barcie i kłody pszczele wśród drzew, chatka bartnika.", "items": [
+    {"preset": "ground", "w": 8.6, "d": 8.6},
+    {"type": "orchard_tree", "h": 4.4, "fruit": null, "at": [-2.7, -2.5]},
+    {"type": "orchard_tree", "h": 4.0, "fruit": null, "at": [2.6, -2.7], "seed": 8},
+    {"type": "orchard_tree", "h": 3.4, "fruit": null, "at": [-3.0, 2.4], "seed": 9},
+    {"type": "log_hive", "at": [-0.2, -2.8], "n": 3, "spread": 2.2},
+    {"type": "log_hive", "at": [-2.2, 0.2], "n": 3, "spread": 2.0, "seed": 4},
+    {"type": "log_hive", "at": [1.9, -0.3], "n": 2, "spread": 1.2, "seed": 5},
+    {"preset": "house", "w": 2.6, "d": 2.4, "h": 1.5, "at": [1.1, 2.6], "doors": [{"side": "front", "u": -0.6, "width": 0.8, "height": 1.35}], "main": true},
+    {"type": "prop", "name": "bucket", "at": [-1.2, 2.4]},
+    {"preset": "fence", "points": [[-4.3, -4.3], [4.3, -4.3], [4.3, 1.0]]}
+  ]},
+  "waxery": {"note": "Woskarnia: kotły do topienia wosku, prasa i kręgi wosku.", "items": [
+    {"preset": "ground", "w": 5.6, "d": 8.6},
+    {"preset": "shop", "w": 4.2, "d": 3.4, "at": [-0.1, -2.4], "doors": [{"side": "front", "u": 1.2, "width": 0.95, "height": 1.7}], "smoke_hole": true, "main": true},
+    {"type": "campfire", "at": [-1.3, 0.7]},
+    {"type": "vat", "at": [-1.3, 0.7], "r": 0.4, "h": 0.6, "liquid": "cloth:d9a640"},
+    {"type": "vat", "at": [0.6, 1.2], "r": 0.55, "h": 0.7, "liquid": "cloth:d9a640"},
+    {"type": "table", "at": [1.8, 2.6]},
+    {"type": "stacks", "at": [-1.7, 3.0], "w": 1.3, "d": 0.5, "rows": 3, "material": "cloth:d9a640", "size": [0.4, 0.14, 0.4]},
+    {"type": "log_hive", "at": [0.2, 3.5], "n": 2, "spread": 0.9},
+    {"type": "prop", "name": "barrel", "at": [2.2, 0.7]}
+  ]},
+  "trapper": {"note": "Chata trapera: skóry na ramach, sidła i sanie.", "items": [
+    {"preset": "ground", "w": 5.6, "d": 5.6},
+    {"preset": "house", "w": 3.6, "d": 3.0, "at": [-0.8, -1.2], "doors": [{"side": "front", "u": -0.55, "width": 0.9, "height": 1.55}], "main": true},
+    {"type": "hide_rack", "at": [1.9, -0.8], "turn": 90, "width": 1.6, "height": 1.4},
+    {"type": "hide_rack", "at": [1.4, 1.9], "width": 1.5, "height": 1.35},
+    {"type": "table", "at": [-1.4, 1.7]},
+    {"type": "fence", "points": [[-2.7, 0.7], [-2.7, 2.7], [-0.4, 2.7]], "height": 0.6},
+    {"type": "stump", "at": [0.0, 0.9]}
+  ]},
+  "tannery": {"note": "Garbarnia: doły i kadzie garbarskie, ramy ze skórami, koryto z wodą.", "items": [
+    {"preset": "ground", "w": 5.6, "d": 8.6},
+    {"preset": "shop", "w": 4.2, "d": 3.2, "at": [0, -2.5], "doors": [{"side": "front", "u": -1.45, "width": 0.95, "height": 1.7}], "main": true},
+    {"type": "vat", "at": [-1.6, 0.3], "r": 0.66, "h": 0.55, "liquid": "ground:5a3a22"},
+    {"type": "vat", "at": [0.0, 0.3], "r": 0.66, "h": 0.55, "liquid": "ground:7a5030"},
+    {"type": "vat", "at": [1.6, 0.3], "r": 0.66, "h": 0.55, "liquid": "plaster:d8d2bc"},
+    {"type": "hide_rack", "at": [-1.2, 2.3], "width": 1.7, "height": 1.45},
+    {"type": "hide_rack", "at": [1.2, 2.5], "width": 1.6, "height": 1.4, "seed": 3},
+    {"type": "prop", "name": "trough", "at": [0.2, 3.6]}
+  ]},
+  "sauna": {"note": "Bania: niska łaźnia zrębowa z piecem kamiennym, kadzie z wodą i drewno.", "items": [
+    {"preset": "ground", "w": 5.6, "d": 5.6},
+    {"preset": "house", "w": 3.4, "d": 3.0, "h": 1.7, "cover": "turf", "pitch": 34, "at": [-0.6, -1.2], "doors": [{"side": "front", "u": -0.45, "width": 0.85, "height": 1.4}], "smoke_hole": true, "main": true},
+    {"type": "vat", "at": [1.9, 0.4], "r": 0.55, "h": 0.75},
+    {"type": "rock_heap", "at": [2.2, -1.5], "r": 0.5, "n": 18},
+    {"type": "woodpile", "at": [-1.6, 1.8], "cols": 6, "rows": 4},
+    {"type": "prop", "name": "bench", "at": [0.5, 1.2]},
+    {"type": "prop", "name": "bucket", "variant": "water", "at": [1.2, 1.3]},
+    {"type": "fish_rack", "at": [1.6, 2.3], "length": 1.6, "h": 1.5}
+  ]}
+}

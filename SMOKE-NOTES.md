@@ -51,6 +51,12 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   z zatwierdzonego `temple.json`, odtworzenie jest z nim zgodne. Przygotowany podgląd większego wariantu (nawa 5,6 × 9,0 m, dach wieży
   ok. 9,7 m); czeka na decyzję. **Wniosek:** nowe budynki oceniać obok chaty i człowieka w tej samej skali, nie w osobnych kadrach.
 
+- **2026-12-23 — wszystkie budynki w nowym stylu (128 modeli, 4 nacje).** Przepisy jako dane (`godot/assets/buildings/`), jeden
+  skrypt `tools/painted-rts/buildings.py`: zbudowanie wszystkich modeli trwa ok. 15 s, kontrola obrysu i drzwi względem katalogu gry bez
+  uwag. Elementy murów: 6 kształtów na nację, tabela masek 0–15 w `godot/data/buildings.json`. Źródła: `docs/budynki/ZRODLA.md`.
+  Zadziałało od razu: gotowe `chapel`, `architecture.build_house`, chata pod strzechą, palisada, rekwizyty, kramy.
+  Kuźnia Replik (gałąź `wip/replica-caracal-10b`) posłużyła tylko jako procedura (wariant → dokumentacja → wymiary → model → porównanie).
+
 ## 2. Gdzie dokumentacja zawiodła
 
 - **Kierunki sprite'a a izometria.** Atlas z `directions=4` ma kierunki `s,w,n,e` i są to widoki *ortogonalne* (budynek „od frontu”). Budynek na
@@ -66,6 +72,13 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Kolory terenu w GLB:** statyczny eksport nie przenosi proceduralnego wzoru podłoża, a Godot 4.7.2
   zaimportował kolory wierzchołków z wyłączonym użyciem w albedo. Skrypt wypieku przypisuje trójkątom warianty
   palety terenu Kuźni, a scena Godota włącza kolory wierzchołków dla tych materiałów. Detale tekstury pozostają do osobnego etapu.
+
+- **Styl `painted-rts` dokłada mech sam**, niezależnie od wilgotności materiału (`weathered(..., moisture=0)`): saraceńskie mury zieleniały.
+  Poprawka: materiał o wilgotności 0 nie zarasta.
+- **Palisada niższa niż 1,85 m** miała drugą belkę na sztywnej wysokości 1,65 m, czyli nad palami. Poprawka w generatorze.
+- **Czas eksportu GLB** nie jest nigdzie opisany: przy `texel_scale=1` model trwa ok. 2 min, przy 2,3 ok. 30 s; większość to kompresja PNG.
+  Nastawa `budget.character.glb.texel_scale` działa też dla scen statycznych, choć nazwa sugeruje tylko postacie.
+- **`contact_sheet`** przy wielu dużych modelach daje bardzo szeroki obraz; arkusze przeglądowe skrypt składa sam.
 
 ## 3. Rozszerzenia i koszt
 
@@ -90,6 +103,18 @@ Lista tego, co jeszcze trzeba będzie dopisać (szacunek S/M/L/XL, nie wykonane)
 | Pola, sady, zagrody jako obiekty o zmiennym wzorze | produkcja | M |
 | Eksport pojedynczego budynku do GLB z metadanymi (obrys, wejście, punkty dymu, okna) | pipeline gry | S–M |
 
+Wykonane 2026-12-23 (gałąź `nova-roma/generatory-franki`, commit `fa973e00`, nie w `main`):
+
+| Rozszerzenie | Koszt (wiersze) |
+|---|---|
+| `forge.gen.historic_build`: domy (10 rodzajów ścian, 6 dachów), domy łodziowate, wieże, mury | 775 |
+| `forge.gen.historic_works`: urządzenia i zagrody (kopalnie, pola, młyn wodny, minaret, okręt, idole…) | 811 |
+| `forge.gen.compound`: działka z przepisu, style kultur, klimat, elementy murów, kontrola obrysu | 222 |
+| przykład, przepis, testy, SPIS, właściciele | ok. 200 |
+| poprawki wspólnego kodu (`painted`, `buildings`) | 7 |
+
+Po stronie gry: przepisy ok. 740 wierszy JSON, skrypt 251 wierszy. Testy dotknięte zmianami przeszły; pełnego zestawu Kuźni nie uruchomiono.
+
 ## 4. Różnice względem kanonu
 
 - Kanon Kuźni (AGENTS/PLAN): Godot jako silnik gier z 3D; generator rozwijany jako narzędzie, a zmiany generatora wracają do repo Skills po
@@ -99,6 +124,9 @@ Lista tego, co jeszcze trzeba będzie dopisać (szacunek S/M/L/XL, nie wykonane)
 - Kanon: Kuźnia ma pierwszeństwo jako generator, gra ustala zasady. Zachowujemy: logika Nova Roma jest napisana od nowa w GDScript,
   nie przez warstwę JS.
 - Odstępstwo organizacyjne: repo gry jest publiczne, Kuźnia prywatna → kopia poza gitem, odtwarzana skryptem.
+
+- 2026-12-23: świadome różnice wobec sprite'ów 2D: Frankowie mają młyn wodny zamiast wiatraka; Dwór Franków to kamienny dom w ogrodzeniu
+  z kamienną bramą (wg spisu Asnapium), bez muru z blankami; kościół ma wejście od wschodu (jak w grze), więc apsydę na zachodzie.
 
 ## 5. Informacyjnie (przyszłość, nie zadanie)
 

@@ -16,6 +16,20 @@ godot --path godot res://view/painted_reference.tscn
 [Pakiet do przeglądu graficznego](docs/review/painted-rts/README.md) zawiera rendery, listę scen i instrukcje.
 Strzałki przesuwają kamerę, a rolka myszy przybliża widok w scenie referencyjnej.
 
+## Wszystkie budynki (128 modeli, 4 nacje)
+
+Przepisy to dane w `godot/assets/buildings/` (`common.json`, `<nacja>.json`, `styles.json`), źródła historyczne w
+[docs/budynki/ZRODLA.md](docs/budynki/ZRODLA.md), a lista modeli z obrysami, wejściami i tabelą masek murów w `godot/data/buildings.json`.
+Modeli GLB nie ma w gicie (są duże); trzeba je wypiec, co wymaga dostępu do prywatnego repo Kuźni:
+
+```bash
+KUZNIA_REF=nova-roma/generatory-franki bash scripts/fetch_kuznia.sh
+python tools/painted-rts/buildings.py --glb --jobs 4          # ok. 40 min na 4 rdzeniach
+python tools/painted-rts/buildings.py --sheets out/buildings  # arkusze przeglądowe
+godot --headless --path godot --script res://tests/check_buildings.gd
+godot --path godot res://view/buildings_gallery.tscn          # strzałki, rolka, 1–4 = nacja
+```
+
 ## Wzorzec graficzny
 
 [Scena referencyjna Painted RTS](tools/painted-rts/README.md) zestawia oryginalną grafikę Canvas z wariantami
