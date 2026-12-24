@@ -1,6 +1,6 @@
 extends Node3D
 # Gallery of every baked building (data/buildings.json + generated/buildings/). One row block per nation.
-# Arrows: camera, wheel: zoom, keys 1-4: jump to a nation.
+# Arrows: camera, wheel: zoom, keys 1-4: jump to a nation. Z: new / lived in / neglected, B: storm damage, N: mended.
 
 const COLUMNS := 6
 const CELL := 15.0
@@ -10,6 +10,9 @@ const BLOCK_GAP := 12.0
 @onready var camera_rig: Node3D = $CameraRig
 
 var anchors: Array[Vector3] = []
+var shown: Array[Dictionary] = []          # {model, hash}
+var wear_step := 1                         # 0 new, 1 lived in, 2 neglected
+var condition := -1                        # -1: some buildings damaged, else BuildingState.Condition for all
 
 
 static func load_glb(path: String) -> Node3D:
@@ -38,6 +41,7 @@ func _ready() -> void:
 				continue
 			model.position = at
 			$Assets.add_child(model)
+			shown.append({"model": model, "hash": absi(hash("%s/%s" % [nation, id]))})
 			var label := Label3D.new()
 			label.text = "%s · %s" % [record["name"], id]
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
@@ -47,7 +51,18 @@ func _ready() -> void:
 		top += ceilf(float(models.size()) / COLUMNS) * CELL + BLOCK_GAP
 	if missing > 0:
 		$Interface/Controls.text = "Brak %d modeli GLB: python tools/painted-rts/buildings.py --glb --jobs 4, potem godot --headless --path godot --import" % missing
+	_show_state()
 	_jump(0)
+
+
+func _show_state() -> void:
+	for entry in shown:
+		var mixed: int = entry["hash"]
+		var wear: float = [0.0, [0.25, 0.5, 0.75][mixed % 3], 1.0][wear_step]
+		var state := condition
+		if state < 0:
+			state = BuildingState.Condition.DAMAGED if mixed % 3 == 0 else BuildingState.Condition.WHOLE
+		BuildingState.apply(entry["model"], wear, state)
 
 
 func _jump(nation: int) -> void:
@@ -68,6 +83,13 @@ func _process(delta: float) -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and event.keycode >= KEY_1 and event.keycode <= KEY_4:
 		_jump(event.keycode - KEY_1)
+	elif event is InputEventKey and event.pressed and event.keycode == KEY_Z:
+		wear_step = (wear_step + 1) % 3
+		_show_state()
+	elif event is InputEventKey and event.pressed and (event.keycode == KEY_B or event.keycode == KEY_N):
+		var wanted := BuildingState.Condition.DAMAGED if event.keycode == KEY_B else BuildingState.Condition.MENDED
+		condition = -1 if condition == wanted else wanted
+		_show_state()
 	elif event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
 			camera.size = maxf(8.0, camera.size / 1.12)

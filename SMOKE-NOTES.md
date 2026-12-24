@@ -104,6 +104,10 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Wzory Kuźni dobierają grubość linii do `px_per_m`** (domyślnie 24 px/m, jak mały sprite). Kto liczy wzór poza renderem
   i wypiekiem atlasów, musi to ustawić (`materials.shading`), inaczej spoiny wychodzą grube jak bloki. Dokumentacja o tym milczy.
 - **Domyślny import tekstur w trybie bez okna** nie włącza kompresji ani mipmap; ustawione w `[importer_defaults]` projektu.
+- **Parametry shadera „na instancję” w Godocie mają twardy limit** (4096 miejsc, czyli ok. 256 siatek w trybie Compatibility).
+  Na małej próbce działały, przy kilkudziesięciu budynkach sypnęły błędami. Zużycie idzie więc stopniami we współdzielonych materiałach.
+- **Kuźnia miała starzenie materiałów (`weathered`), ale żadnych uszkodzeń budynków**, a przy wspólnych teksturach starzenie znika.
+  Dach z darni ma materiał `ground` (tak samo jak ziemia), a płot żerdziowy to `rail_*`, nie `fence_*` — oba wyszły dopiero na obrazie.
 - **`contact_sheet`** przy wielu dużych modelach daje bardzo szeroki obraz; arkusze przeglądowe skrypt składa sam.
 
 ## 3. Rozszerzenia i koszt
@@ -157,6 +161,25 @@ Zadziałało od razu: krowa z `creature_forge` jako statyczny element obejścia.
 sprawdzania czytelności (arkusz w skali gry robiliśmy własnym skryptem). **Propozycja dla Kuźni:** dym, para i ogień jako
 punkty emisji w metadanych modelu — ruch bardzo pomaga rozpoznać piekarnię, hutę, mielerz i łaźnię.
 
+Dopisane 2026-12-24: **zużycie i życie budynków** (prośba właściciela: żywy świat zamiast makiety).
+
+| Rozszerzenie | Koszt |
+|---|---|
+| Kuźnia `forge.gen.decay`: stare łaty, chwasty, szkody po burzy i naprawy jako warstwy; `merged_static` trzyma warstwy osobno | ok. 670 wierszy z testem (7) i przykładem, karta, SPIS |
+| gra: `shaders/wear.gdshader` (brud, zawilgocenie, zacieki, mech, pęknięcia, na pustyni piasek), `view/building_state.gd`, import, galeria | ok. 210 wierszy |
+
+| Pomiar (128 modeli) | przed | po |
+|---|---|---|
+| GLB | 99 MB | 110 MB |
+| po imporcie w grze / z tego tekstury | 76 / 44 MB | 82 / 44 MB |
+| trójkąty (wszystkie warstwy) | 1,23 mln | 1,37 mln |
+| wywołania rysowania w zwykłym stanie | 3308 | 3876 |
+
+Zużycie powierzchni nie zwiększa plików ani tekstur (liczy je shader), koszt po stronie karty graficznej nie jest zmierzony
+(tylko llvmpipe). Stopnie zużycia: 0 nowy, 0,25–0,75 zamieszkany, 1 zaniedbany; sąsiednie budynki różnią się same, z położenia.
+Gra może przełączać stan budynku: cały, po burzy, naprawiony. Słabe strony: na ciemnym drewnie i kamieniu zacieków prawie
+nie widać, a szkoda po burzy z daleka jest mała. Elementy murów dostają tylko shader (bez wyłomów).
+
 ## 4. Różnice względem kanonu
 
 - Kanon Kuźni (AGENTS/PLAN): Godot jako silnik gier z 3D; generator rozwijany jako narzędzie, a zmiany generatora wracają do repo Skills po
@@ -171,8 +194,8 @@ punkty emisji w metadanych modelu — ruch bardzo pomaga rozpoznać piekarnię, 
   z kamienną bramą (wg spisu Asnapium), bez muru z blankami; kościół ma wejście od wschodu (jak w grze), więc apsydę na zachodzie.
 
 - 2026-12-24: cena wspólnych tekstur — ściany i dachy nie mają już mchu, zawilgoceń ani zacieków (powtarzałyby się w pasy),
-  są czystsze i trochę jaśniejsze. Ziemia zachowuje własną teksturę. Zużycie budynków można przywrócić nakładką w silniku
-  (szum w przestrzeni świata), bez powiększania modeli.
+  są czystsze i trochę jaśniejsze. Ziemia zachowuje własną teksturę. Przywrócone tego samego dnia shaderem w silniku
+  (szum w przestrzeni świata), bez powiększania tekstur — patrz „zużycie i życie budynków”.
 
 ## 5. Informacyjnie (przyszłość, nie zadanie)
 

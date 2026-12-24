@@ -42,4 +42,4 @@ offset_top = 14.0
 theme_override_colors/font_shadow_color = Color(0.05, 0.08, 0.05, 0.95)
 theme_override_constants/shadow_offset_x = 2
 theme_override_constants/shadow_offset_y = 2
-text = "Strzałki: kamera   •   Rolka: zbliżenie   •   1–4: nacja"
+text = "Strzałki: kamera   •   Rolka: zbliżenie   •   1–4: nacja   •   Z: zużycie   •   B: po burzy   •   N: naprawione"

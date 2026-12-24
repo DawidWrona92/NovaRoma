@@ -36,8 +36,7 @@ func _check() -> void:
 				for surface in node.mesh.get_surface_count():
 					var indices: PackedInt32Array = node.mesh.surface_get_arrays(surface)[Mesh.ARRAY_INDEX]
 					triangles += indices.size() / 3
-					var material := node.mesh.surface_get_material(surface) as StandardMaterial3D
-					if material == null:
+					if node.mesh.surface_get_material(surface) == null:
 						problems.append(name + ": powierzchnia bez materiału")
 			var size: Array = record["size_m"]
 			if first:

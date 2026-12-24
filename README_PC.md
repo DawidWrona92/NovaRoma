@@ -29,8 +29,12 @@ python tools/painted-rts/buildings.py --glb --jobs 4          # ok. 1-2 min na 4
 godot --headless --path godot --import                        # tekstury i modele do Godota (raz po wypieku)
 python tools/painted-rts/buildings.py --sheets out/buildings  # arkusze przeglądowe
 godot --headless --path godot --script res://tests/check_buildings.gd
-godot --path godot res://view/buildings_gallery.tscn          # strzałki, rolka, 1–4 = nacja
+godot --path godot res://view/buildings_gallery.tscn          # strzałki, rolka, 1–4 = nacja, Z zużycie, B burza, N naprawa
 ```
+
+Zużycie budynków ma dwie części. Powierzchnie (brud, zawilgocenie, zacieki, mech, na pustyni piasek) liczy
+`godot/shaders/wear.gdshader`. Urwane gonty, dziury w strzesze, połamane płoty i łaty są w modelach jako warstwy z Kuźni
+(`forge.gen.decay`). Jedno i drugie ustawia `BuildingState.apply(model, zużycie, stan)` z `godot/view/building_state.gd`.
 
 ## Wzorzec graficzny
 

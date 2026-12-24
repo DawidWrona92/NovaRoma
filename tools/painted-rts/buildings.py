@@ -30,6 +30,7 @@ from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 from forge.camera import iso2to1  # noqa: E402
 from forge.export import render_directions  # noqa: E402
 from forge.gen.compound import TILE_M, build_compound, fit_report  # noqa: E402
+from forge.gen.decay import add_decay  # noqa: E402
 from forge.mesh import compose, rotate_y, translate  # noqa: E402
 from forge.scene import Scene  # noqa: E402
 from forge.scene_glb import export_scene_glb  # noqa: E402
@@ -140,11 +141,18 @@ def drop_hidden(scene: Scene) -> Scene:
     return scene
 
 
+def lived_in(nation: str, model: str, scene: Scene) -> Scene:
+    """Old repairs, weeds and the storm layers (`forge.gen.decay`). Wall pieces repeat side by side: theirs is the shader's."""
+    if model.startswith(("wall", "gate")):
+        return scene
+    return add_decay(scene, seed=1 + sum(map(ord, model + nation)), dry=nation == "saracens")
+
+
 def bake(nation: str, model: str, texel_scale: float) -> tuple[str, int]:
     """One GLB; its own function so that models bake in parallel processes."""
     styles = load(DATA / "styles.json")
     recipe, entry = next((r, e) for m, r, e in plan(nation) if m == model)
-    scene = drop_hidden(build(nation, model, recipe, entry, styles))
+    scene = drop_hidden(lived_in(nation, model, build(nation, model, recipe, entry, styles)))
     path = ROOT / "godot" / "generated" / "buildings" / nation / f"{model}.glb"
     path.parent.mkdir(parents=True, exist_ok=True)
     export_scene_glb(scene, path, style="painted-rts", seed=7, navigation=None, audit="off", pack=True, merge_objects=True,
@@ -226,7 +234,7 @@ def main(argv: list[str] | None = None) -> int:
         for model, recipe, entry in plan(nation):
             if only and model not in only:
                 continue
-            scene = build(nation, model, recipe, entry, styles)
+            scene = lived_in(nation, model, build(nation, model, recipe, entry, styles))
             report = fit_report(scene, entry["obrys"], tolerance=0.35)
             gap = entrance_gap(scene, entry) if not model.startswith(("wall", "gate")) else None
             total += 1
