@@ -76,6 +76,10 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   | wywołania rysowania (wszystkie modele na ekranie) | 6274 | 3308 |
   | wypiek na 4 rdzeniach | 942 s | ok. 70 s |
 
+- **Ludzie (Kuźnia Replik, przypięty commit `cdbc006e`):** ubranie z przepisu postaci, warianty tej samej postaci
+  i osobne przedmioty z kartą źródeł zadziałały. Gotowe: Wikingowie z X w. (łucznik, tarczownik przyjęty jako wzór,
+  włócznik). Przepisy są w prywatnym repozytorium Skills, nie tutaj. Do gry jeszcze ich nie wstawiłem.
+
 ## 2. Gdzie dokumentacja zawiodła
 
 - **Kierunki sprite'a a izometria.** Atlas z `directions=4` ma kierunki `s,w,n,e` i są to widoki *ortogonalne* (budynek „od frontu”). Budynek na
@@ -109,6 +113,9 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Kuźnia miała starzenie materiałów (`weathered`), ale żadnych uszkodzeń budynków**, a przy wspólnych teksturach starzenie znika.
   Dach z darni ma materiał `ground` (tak samo jak ziemia), a płot żerdziowy to `rail_*`, nie `fence_*` — oba wyszły dopiero na obrazie.
 - **`contact_sheet`** przy wielu dużych modelach daje bardzo szeroki obraz; arkusze przeglądowe skrypt składa sam.
+
+- **Ludzie:** `replica.py check` porównuje eksport z przepisem, nie z zabytkiem; bez nakładek na zdjęcia nie mówi nic
+  o wierności. Klip `rest` z eksportu trzyma ręce za tułowiem. Poniżej 25 lat postaci nie ma, o czym mówi dopiero błąd.
 
 ## 3. Rozszerzenia i koszt
 
@@ -179,6 +186,10 @@ Zużycie powierzchni nie zwiększa plików ani tekstur (liczy je shader), koszt 
 (tylko llvmpipe). Stopnie zużycia: 0 nowy, 0,25–0,75 zamieszkany, 1 zaniedbany; sąsiednie budynki różnią się same, z położenia.
 Gra może przełączać stan budynku: cały, po burzy, naprawiony. Słabe strony: na ciemnym drewnie i kamieniu zacieków prawie
 nie widać, a szkoda po burzy z daleka jest mała. Elementy murów dostają tylko shader (bez wyłomów).
+
+- **Ludzie:** własna tekstura kolczugi, własne przedmioty (hełm, tarcze, miecz, łuk, włócznia, kołczan, nóż, czapka)
+  i własny skrypt renderu. Hełm i sprzęt noszony nie są przypięte do kości. Postać ma ok. 100–120 tys. trójkątów,
+  więc przed wstawieniem do gry potrzebny jest LOD.
 
 ## 4. Różnice względem kanonu
 
