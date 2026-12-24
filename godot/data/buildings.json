@@ -332,11 +332,11 @@
     ],
     "entrance": null,
     "size_m": [
-     -Infinity,
-     -Infinity,
-     -Infinity
+     1.32,
+     3.79,
+     1.32
     ],
-    "triangles": 0,
+    "triangles": 1044,
     "glb": "generated/buildings/franks/wall_post.glb"
    },
    "wall_end": {
@@ -895,11 +895,11 @@
     ],
     "entrance": null,
     "size_m": [
-     -Infinity,
-     -Infinity,
-     -Infinity
+     1.32,
+     3.79,
+     1.32
     ],
-    "triangles": 0,
+    "triangles": 180,
     "glb": "generated/buildings/saracens/wall_post.glb"
    },
    "wall_end": {

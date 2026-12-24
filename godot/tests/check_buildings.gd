@@ -9,7 +9,11 @@ func _initialize() -> void:
 
 
 func _check() -> void:
-	var manifest: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://data/buildings.json"))
+	var manifest: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://data/buildings.json"))
+	if not manifest is Dictionary:
+		print("data/buildings.json nie jest poprawnym JSON-em")
+		quit(1)
+		return
 	var gallery: GDScript = load("res://view/buildings_gallery.gd")
 	var problems: Array[String] = []
 	var count := 0

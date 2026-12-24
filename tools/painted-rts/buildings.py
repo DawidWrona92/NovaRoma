@@ -210,6 +210,8 @@ def main(argv: list[str] | None = None) -> int:
             gap = entrance_gap(scene, entry) if not model.startswith(("wall", "gate")) else None
             total += 1
             problems = []
+            if not report["triangles"]:
+                problems.append("empty model")
             if not report["fits"]:
                 problems.append(f"sticks out {report['overhang']:.2f} m beyond {entry['obrys']}")
             if gap is not None and gap > 1.0:
@@ -230,7 +232,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{nation}: {len(records)} models")
     if args.manifest:
         path = ROOT / "godot" / "data" / "buildings.json"
-        path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1, allow_nan=False) + "\n", encoding="utf-8")
         print("manifest:", path)
     if args.glb:
         size = 0

@@ -57,6 +57,13 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   Zadziałało od razu: gotowe `chapel`, `architecture.build_house`, chata pod strzechą, palisada, rekwizyty, kramy.
   Kuźnia Replik (gałąź `wip/replica-caracal-10b`) posłużyła tylko jako procedura (wariant → dokumentacja → wymiary → model → porównanie).
 
+- **2026-12-24 — import w Godocie 4.6.3 sprawdzony.** Instalator Kuźni (`tools/install_godot.py`) zadziałał w kontenerze od razu.
+  `godot/tests/check_buildings.gd` wczytał 128 GLB (1 161 101 trójkątów, ok. 400 MB), rozmiary zgodne z manifestem, 0 uwag;
+  zrzuty galerii (OpenGL, llvmpipe) wyglądają jak rendery Kuźni. Wypiek: 1168 s na 4 rdzeniach.
+  Test w Godocie wykrył pusty model `wall_post` (Frankowie, Saraceni), którego nie złapał test generatora ani kontrola obrysu
+  (pusta scena „mieści się” w polu). Poprawione w `a5158444`; skrypt i test odrzucają teraz puste modele.
+  **Do zrobienia przed grą:** 400 MB GLB to dużo — tekstury wspólne dla wielu modeli albo rzadsze teksele.
+
 ## 2. Gdzie dokumentacja zawiodła
 
 - **Kierunki sprite'a a izometria.** Atlas z `directions=4` ma kierunki `s,w,n,e` i są to widoki *ortogonalne* (budynek „od frontu”). Budynek na
