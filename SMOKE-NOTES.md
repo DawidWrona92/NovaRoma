@@ -81,6 +81,8 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   włócznik). Przepisy są w prywatnym repozytorium Skills, nie tutaj. Do gry jeszcze ich nie wstawiłem.
 - **Broń w dłoniach:** każdy żołnierz to jeden GLB z klipem `stand`, a sprzęt wisi na kościach i idzie za ruchem.
   Kinematyka szkieletu z Kuźni wystarczyła; pozy i zaginanie palców to nasz skrypt (w Skills).
+- **Druga frakcja (Frankowie)** powstała na tym samym kodzie postaci: nowe są przepisy, sprzęt i pozy. Sam wąs (`mustache`)
+  wychodzi dobrze. Łuskę, obszycie tunik i wiązanie owijaczy trzeba było malować na gotowej teksturze.
 
 ## 2. Gdzie dokumentacja zawiodła
 
@@ -119,6 +121,7 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Ludzie:** `replica.py check` porównuje eksport z przepisem, nie z zabytkiem; bez nakładek na zdjęcia nie mówi nic
   o wierności. Klip `rest` z eksportu trzyma ręce za tułowiem. Poniżej 25 lat postaci nie ma, o czym mówi dopiero błąd.
   `correction_samples` dawało czarne dziury w ubraniu w nowej pozie, `hide` nie usuwało rzęs z eksportu.
+  Dodanie nowej tekstury przez `cloth.File` bez `smooth()` kończy się błędem, który nie mówi, czego brakuje.
 
 ## 3. Rozszerzenia i koszt
 
