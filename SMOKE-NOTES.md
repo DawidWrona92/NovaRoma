@@ -79,6 +79,8 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Ludzie (Kuźnia Replik, przypięty commit `cdbc006e`):** ubranie z przepisu postaci, warianty tej samej postaci
   i osobne przedmioty z kartą źródeł zadziałały. Gotowe: Wikingowie z X w. (łucznik, tarczownik przyjęty jako wzór,
   włócznik). Przepisy są w prywatnym repozytorium Skills, nie tutaj. Do gry jeszcze ich nie wstawiłem.
+- **Broń w dłoniach:** każdy żołnierz to jeden GLB z klipem `stand`, a sprzęt wisi na kościach i idzie za ruchem.
+  Kinematyka szkieletu z Kuźni wystarczyła; pozy i zaginanie palców to nasz skrypt (w Skills).
 
 ## 2. Gdzie dokumentacja zawiodła
 
@@ -116,6 +118,7 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 
 - **Ludzie:** `replica.py check` porównuje eksport z przepisem, nie z zabytkiem; bez nakładek na zdjęcia nie mówi nic
   o wierności. Klip `rest` z eksportu trzyma ręce za tułowiem. Poniżej 25 lat postaci nie ma, o czym mówi dopiero błąd.
+  `correction_samples` dawało czarne dziury w ubraniu w nowej pozie, `hide` nie usuwało rzęs z eksportu.
 
 ## 3. Rozszerzenia i koszt
 
@@ -188,8 +191,8 @@ Gra może przełączać stan budynku: cały, po burzy, naprawiony. Słabe strony
 nie widać, a szkoda po burzy z daleka jest mała. Elementy murów dostają tylko shader (bez wyłomów).
 
 - **Ludzie:** własna tekstura kolczugi, własne przedmioty (hełm, tarcze, miecz, łuk, włócznia, kołczan, nóż, czapka)
-  i własny skrypt renderu. Hełm i sprzęt noszony nie są przypięte do kości. Postać ma ok. 100–120 tys. trójkątów,
-  więc przed wstawieniem do gry potrzebny jest LOD.
+  i własny skrypt renderu. Postać ze sprzętem ma ok. 127–179 tys. trójkątów
+  i 12–21 MB, więc przed wstawieniem do gry potrzebny jest LOD i mniejsze tekstury.
 
 ## 4. Różnice względem kanonu
 
