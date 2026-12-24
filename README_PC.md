@@ -24,7 +24,7 @@ Modeli GLB nie ma w gicie (są duże); trzeba je wypiec, co wymaga dostępu do p
 
 ```bash
 KUZNIA_REF=nova-roma/generatory-franki bash scripts/fetch_kuznia.sh
-python tools/painted-rts/buildings.py --glb --jobs 4          # ok. 40 min na 4 rdzeniach
+python tools/painted-rts/buildings.py --glb --jobs 4          # ok. 20 min na 4 rdzeniach
 python tools/painted-rts/buildings.py --sheets out/buildings  # arkusze przeglądowe
 godot --headless --path godot --script res://tests/check_buildings.gd
 godot --path godot res://view/buildings_gallery.tscn          # strzałki, rolka, 1–4 = nacja

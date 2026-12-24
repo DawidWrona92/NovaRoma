@@ -122,6 +122,19 @@ Wykonane 2026-12-23 (gałąź `nova-roma/generatory-franki`, commit `fa973e00`, 
 
 Po stronie gry: przepisy ok. 740 wierszy JSON, skrypt 251 wierszy. Testy dotknięte zmianami przeszły; pełnego zestawu Kuźni nie uruchomiono.
 
+Dopisane 2026-12-24 (commit `de95234b`): **czytelność budynków.** Przegląd bez podpisów pokazał, że wiele zawodów to ta sama
+chata z drobiazgiem obok (drwal, leśnik, myśliwy, zbieracz, traper prawie nie do odróżnienia). Przyczyny: chata zajmowała
+większość działki, rekwizyty były w skali 1:1, a wiaty zasłaniały to, co pod nimi.
+
+| Rozszerzenie | Koszt |
+|---|---|
+| `forge.gen.historic_trades`: 22 duże znaki zawodów (zwierzęta, drewno, jedzenie, tkaniny, świece, metal, łaźnia) | ok. 430 wierszy |
+| przepisy gry: ok. 25 typów przebudowanych | przepisy JSON |
+
+Zadziałało od razu: krowa z `creature_forge` jako statyczny element obejścia. Brakowało: wielbłąda, jelenia i narzędzi do
+sprawdzania czytelności (arkusz w skali gry robiliśmy własnym skryptem). **Propozycja dla Kuźni:** dym, para i ogień jako
+punkty emisji w metadanych modelu — ruch bardzo pomaga rozpoznać piekarnię, hutę, mielerz i łaźnię.
+
 ## 4. Różnice względem kanonu
 
 - Kanon Kuźni (AGENTS/PLAN): Godot jako silnik gier z 3D; generator rozwijany jako narzędzie, a zmiany generatora wracają do repo Skills po

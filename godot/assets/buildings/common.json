@@ -1,51 +1,47 @@
 {
-  "woodcutter": {"note": "Chata drwala: dom, wiata z ułożonym drewnem, pień do rąbania, pryzma kłód.", "items": [
+  "woodcutter": {"note": "Chata drwala: mała chata, pień z wielką siekierą, sągi drewna.", "items": [
     {"preset": "ground", "w": 5.6, "d": 5.6},
-    {"preset": "house", "w": 4.2, "d": 3.0, "at": [-0.6, -1.2], "doors": [{"side": "front", "u": -0.6, "width": 0.9, "height": 1.65}], "main": true},
-    {"preset": "shed", "w": 2.2, "d": 1.6, "at": [1.55, 1.65], "eave": 1.8, "ridge": 2.4},
-    {"type": "woodpile", "at": [1.55, 1.45], "cols": 5, "rows": 4, "with_roof": false},
-    {"type": "stump", "at": [0.1, 1.9]},
-    {"type": "timber_stack", "at": [-1.8, 2.05], "length": 1.9, "n": 3, "rows": 2, "r": 0.14}
+    {"preset": "house", "w": 3.0, "d": 2.4, "at": [-1.2, -1.6], "doors": [{"side": "front", "u": 0.0, "width": 0.9, "height": 1.65}], "main": true},
+    {"type": "chopping_block", "at": [1.2, 0.8]},
+    {"type": "woodpile", "at": [1.6, -1.8], "cols": 5, "rows": 7, "with_roof": false},
+    {"type": "timber_stack", "at": [-1.3, 1.9], "length": 2.3, "n": 4, "rows": 3, "r": 0.16}
   ]},
-  "forester": {"note": "Leśniczówka z grządkami sadzonek za plecionką.", "items": [
+  "forester": {"note": "Leśniczówka: szkółka młodych drzewek na grządkach.", "items": [
     {"preset": "ground", "w": 5.6, "d": 5.6},
-    {"preset": "house", "w": 4.2, "d": 3.0, "at": [-0.5, -1.2], "doors": [{"side": "front", "u": -0.9, "width": 0.9, "height": 1.65}], "main": true},
-    {"type": "seedbed", "at": [1.3, 1.7], "width": 2.3, "depth": 1.2, "columns": 4},
-    {"type": "fence", "points": [[0.0, 0.95], [0.0, 2.55], [2.7, 2.55], [2.7, 0.95]], "height": 0.5},
-    {"type": "prop", "name": "shovel", "at": [2.6, 0.5]},
-    {"type": "prop", "name": "basket", "variant": "deep", "at": [-0.5, 2.2]},
-    {"type": "orchard_tree", "h": 1.2, "fruit": null, "at": [-2.3, 1.9]}
+    {"preset": "house", "w": 2.6, "d": 2.3, "at": [-1.4, -1.6], "doors": [{"side": "front", "u": 0.0, "width": 0.85, "height": 1.65}], "main": true},
+    {"type": "saplings", "at": [1.35, -0.1], "w": 2.6, "d": 5.0, "rows": 4, "columns": 3},
+    {"type": "saplings", "at": [-1.4, 1.5], "w": 2.4, "d": 2.2, "rows": 2, "columns": 3, "seed": 5},
+    {"type": "prop", "name": "shovel", "at": [-0.1, 0.4]},
+    {"type": "prop", "name": "bucket", "at": [-0.2, -0.3], "variant": "water"}
   ]},
-  "hunter": {"note": "Chata myśliwego: stół do oprawiania i ramy ze skórami.", "items": [
+  "hunter": {"note": "Chata myśliwego: ubity jeleń na ramie, poroże na szczycie, rozpięta skóra.", "items": [
     {"preset": "ground", "w": 5.6, "d": 5.6},
-    {"preset": "house", "w": 3.8, "d": 3.2, "at": [-0.8, -1.1], "doors": [{"side": "front", "u": -0.3, "width": 0.9, "height": 1.65}], "main": true},
-    {"type": "table", "at": [1.95, 0.35]},
-    {"type": "hide_rack", "at": [1.5, 2.1], "width": 1.6, "height": 1.4},
-    {"type": "hide_rack", "at": [2.35, -1.2], "turn": 90, "width": 1.3, "height": 1.3},
-    {"type": "prop", "name": "bucket", "variant": "water", "at": [0.3, 1.1]},
-    {"type": "stump", "at": [-2.0, 1.8]}
+    {"preset": "house", "w": 3.0, "d": 2.6, "at": [-1.2, -1.4], "doors": [{"side": "front", "u": 0.1, "width": 0.9, "height": 1.65}], "main": true},
+    {"type": "antlers", "at": [0.42, -1.4], "turn": 90, "y": 2.0, "size": 1.2},
+    {"type": "game_frame", "at": [1.3, 1.1], "h": 2.5},
+    {"type": "hide_rack", "at": [-1.3, 1.9], "width": 1.7, "height": 1.5},
+    {"type": "stump", "at": [0.0, 1.7]}
   ]},
-  "sawmill": {"note": "Tartak sprzed pił wodnych: trak ręczny na kozłach pod wiatą, stosy kłód i desek.", "items": [
+  "sawmill": {"note": "Tartak sprzed pił wodnych: trak ręczny z wielką piłą pod gołym niebem, sterty kłód i desek.", "items": [
     {"preset": "ground", "w": 8.6, "d": 5.6},
-    {"preset": "shed", "w": 4.2, "d": 2.8, "at": [0.8, -0.9], "eave": 2.6, "ridge": 3.4},
-    {"type": "sawpit", "at": [0.8, -0.9], "length": 3.0},
-    {"type": "timber_stack", "at": [-2.8, -1.6], "length": 2.6, "n": 4, "rows": 3},
-    {"type": "timber_stack", "at": [-2.8, 0.6], "length": 2.6, "n": 3, "rows": 2},
-    {"type": "stacks", "at": [2.6, 1.9], "w": 2.4, "d": 0.6, "rows": 4, "material": "wood_oak_riven:b08a5c", "size": [1.2, 0.09, 0.2]},
-    {"type": "prop", "name": "handcart", "variant": "loaded", "at": [-0.9, 1.9], "turn": 90},
-    {"type": "stump", "at": [3.6, -0.4]}
+    {"type": "sawpit", "at": [0.3, -0.5], "length": 3.6},
+    {"type": "timber_stack", "at": [-3.0, -1.2], "length": 2.4, "n": 4, "rows": 4, "r": 0.19},
+    {"type": "stacks", "at": [3.1, -1.5], "w": 2.2, "d": 0.9, "rows": 9, "material": "wood_oak_riven:c49a62", "size": [1.1, 0.09, 0.22]},
+    {"type": "stacks", "at": [3.0, 0.3], "w": 2.2, "d": 0.9, "rows": 6, "material": "wood_oak_riven:b08a5c", "size": [1.1, 0.09, 0.22]},
+    {"type": "timber_stack", "at": [-2.6, 1.6], "length": 2.4, "n": 2, "rows": 1, "r": 0.2},
+    {"type": "prop", "name": "handcart", "at": [1.4, 1.9], "variant": "loaded", "turn": 90}
   ]},
-  "dairy": {"note": "Mleczarnia: izba serowarska, zagroda, stągwie z mlekiem, stół do serów.", "items": [
+  "dairy": {"note": "Mleczarnia: krowy w zagrodzie, regał z serami, stągwie z mlekiem.", "items": [
     {"preset": "ground", "w": 5.6, "d": 8.6},
-    {"preset": "shop", "w": 4.6, "d": 3.2, "at": [0, -2.6], "doors": [{"side": "front", "u": 0, "width": 0.95, "height": 1.75}], "windows": [{"side": "front", "u": 1.5, "sill": 1.0}], "main": true},
-    {"preset": "fence", "points": [[-2.7, 0.6], [-2.7, 4.2], [-0.6, 4.2]]},
-    {"preset": "fence", "points": [[0.6, 4.2], [2.7, 4.2], [2.7, 0.6]]},
-    {"type": "prop", "name": "trough", "variant": "intact", "at": [1.7, 3.3]},
-    {"type": "vat", "at": [-1.9, 0.2], "r": 0.34, "h": 0.8, "liquid": "plaster:e8e2cc"},
-    {"type": "vat", "at": [-1.1, 0.0], "r": 0.3, "h": 0.7, "liquid": "plaster:e8e2cc"},
-    {"type": "table", "at": [1.6, 0.2]},
-    {"type": "prop", "name": "bucket", "variant": "water", "at": [0.9, 0.6]},
-    {"type": "mound", "at": [-1.6, 2.9], "r": 0.75, "h": 1.1, "material": "straw_dry", "tufts": 0}
+    {"preset": "shop", "w": 3.2, "d": 2.6, "at": [-1.0, -2.8], "doors": [{"side": "front", "u": 0.5, "width": 0.95, "height": 1.75}], "main": true},
+    {"type": "cheese_rack", "at": [1.6, -2.3], "w": 1.7},
+    {"preset": "fence", "points": [[-2.7, 0.2], [-2.7, 4.2], [-0.6, 4.2]]},
+    {"preset": "fence", "points": [[0.6, 4.2], [2.7, 4.2], [2.7, 0.2]]},
+    {"type": "cow", "at": [-0.9, 1.3], "turn": 65},
+    {"type": "cow", "at": [0.9, 3.0], "turn": -70, "coat": "8a5a38", "graze": true},
+    {"type": "vat", "at": [-2.0, -0.7], "r": 0.34, "h": 0.8, "liquid": "plaster:f2eedc"},
+    {"type": "vat", "at": [-1.2, -0.8], "r": 0.3, "h": 0.7, "liquid": "plaster:f2eedc"},
+    {"type": "prop", "name": "bucket", "at": [-0.4, -0.6], "variant": "water"}
   ]},
   "orchard": {"note": "Sad za niskim ogrodzeniem, kosze na owoce.", "items": [
     {"preset": "ground", "w": 8.6, "d": 8.6},
@@ -87,70 +83,64 @@
     {"type": "prop", "name": "basket", "variant": "deep", "at": [-0.4, 1.0]},
     {"type": "prop", "name": "handcart", "variant": "loaded", "at": [1.6, 3.0], "turn": 70}
   ]},
-  "store": {"note": "Skład: spichlerz z szerokimi wrotami, beczki i worki.", "items": [
+  "store": {"note": "Skład: mały spichlerz, stos worków i piramida beczek.", "items": [
     {"preset": "ground", "w": 8.6, "d": 5.6},
-    {"preset": "store_house", "w": 6.6, "d": 3.4, "at": [0, -0.9], "doors": [{"side": "front", "u": 0, "width": 1.6, "height": 2.0}], "main": true},
-    {"type": "prop", "name": "barrel", "at": [-2.9, 1.3]},
-    {"type": "prop", "name": "barrel", "at": [-2.2, 1.45]},
-    {"type": "prop", "name": "barrel", "at": [-2.55, 2.1]},
-    {"type": "prop", "name": "sack", "variant": "grain", "at": [1.8, 1.3]},
-    {"type": "prop", "name": "sack", "variant": "grain", "at": [2.3, 1.7]},
-    {"type": "prop", "name": "sack", "variant": "grain", "at": [2.7, 1.2]},
-    {"type": "prop", "name": "chest", "at": [3.3, 2.1], "turn": 15},
-    {"type": "jars", "at": [-1.3, 2.0], "n": 3, "spread": 0.8}
+    {"preset": "store_house", "w": 4.0, "d": 3.0, "at": [-1.2, -1.2], "doors": [{"side": "front", "u": 1.2, "width": 1.5, "height": 2.0}], "main": true},
+    {"type": "sack_pile", "at": [2.4, -1.3], "base": 4},
+    {"type": "barrel_pyramid", "at": [2.6, 1.3], "base": 3},
+    {"type": "sack_pile", "at": [-2.7, 1.5], "base": 3, "seed": 4},
+    {"type": "prop", "name": "chest", "at": [-0.9, 1.9], "turn": 15},
+    {"type": "prop", "name": "handcart", "at": [0.7, 1.3], "variant": "loaded", "turn": 80}
   ]},
-  "settlement": {"note": "Osada: dom zebrań, dwa mniejsze domy, studnia.", "items": [
+  "settlement": {"note": "Osada: dom zebrań z chorągwiami, dwa domy, studnia i wóz.", "items": [
     {"preset": "ground", "w": 11.6, "d": 8.6},
-    {"preset": "shop", "w": 6.0, "d": 3.6, "at": [-2.4, -2.0], "h": 2.4, "smoke_hole": false, "doors": [{"side": "front", "u": 0, "width": 1.2, "height": 1.85}], "windows": [{"side": "front", "u": -2.0, "sill": 1.0}, {"side": "front", "u": 2.0, "sill": 1.0}], "main": true},
-    {"preset": "house", "w": 3.6, "d": 3.0, "at": [3.4, -2.2]},
-    {"preset": "house", "w": 3.4, "d": 2.8, "at": [3.6, 1.8], "turn": -90},
-    {"type": "well", "at": [0.0, 1.6]},
-    {"preset": "fence", "points": [[-5.7, 0.4], [-5.7, 4.2], [-2.0, 4.2]]},
-    {"type": "seedbed", "at": [-4.0, 2.6], "width": 2.6, "depth": 1.6, "columns": 5},
-    {"type": "prop", "name": "handcart", "at": [-1.4, 2.8], "turn": 40},
-    {"type": "woodpile", "at": [1.9, 3.7], "cols": 6, "rows": 4, "with_roof": false}
+    {"preset": "shop", "w": 5.6, "d": 3.6, "at": [-2.4, -2.0], "h": 2.4, "smoke_hole": false, "windows": [{"side": "front", "u": -1.9, "sill": 1.0}, {"side": "front", "u": 1.9, "sill": 1.0}], "doors": [{"side": "front", "u": 0.0, "width": 1.2, "height": 1.85}], "main": true},
+    {"preset": "house", "w": 3.4, "d": 2.8, "at": [3.4, -2.2]},
+    {"preset": "house", "w": 3.2, "d": 2.6, "at": [3.6, 1.8], "turn": -90},
+    {"type": "banner", "at": [-4.6, 0.6], "cloth": "$emblem", "h": 4.4},
+    {"type": "banner", "at": [-0.2, 0.6], "cloth": "$emblem", "h": 4.4},
+    {"type": "well", "at": [0.0, 2.0]},
+    {"preset": "fence", "points": [[-5.7, 1.2], [-5.7, 4.2], [-2.0, 4.2]]},
+    {"type": "seedbed", "at": [-4.0, 2.8], "width": 2.6, "depth": 1.5, "columns": 5},
+    {"type": "wagon", "at": [-1.7, 2.9], "turn": 70},
+    {"type": "sack_pile", "at": [1.9, 3.5], "base": 2}
   ]},
-  "minestore": {"note": "Skład górniczy: wiata, hałdy rud, węgla i ciosanego kamienia.", "items": [
+  "minestore": {"note": "Skład górniczy: trzy wielkie hałdy pod gołym niebem: ruda, węgiel, ciosany kamień.", "items": [
     {"preset": "ground", "w": 8.6, "d": 5.6},
-    {"preset": "shed", "w": 5.6, "d": 2.6, "at": [0, -1.3], "eave": 2.2, "ridge": 3.0},
-    {"type": "rock_heap", "at": [-1.9, -1.2], "r": 0.85, "n": 34, "material": "stone:8a5638", "size": 0.16},
-    {"type": "rock_heap", "at": [0.1, -1.2], "r": 0.85, "n": 34, "material": "stone:2c2c31", "size": 0.16},
-    {"type": "stacks", "at": [2.0, -1.2], "w": 1.6, "d": 1.0, "rows": 4, "material": "stone_limestone_cut:b9ae98", "size": [0.45, 0.24, 0.3]},
-    {"type": "prop", "name": "handcart", "at": [-2.6, 1.5], "turn": 75},
-    {"type": "prop", "name": "basket", "variant": "deep", "at": [-0.6, 1.0]},
-    {"type": "prop", "name": "shovel", "at": [0.8, 0.7]},
-    {"type": "prop", "name": "chest", "at": [2.9, 1.3], "turn": -20}
+    {"type": "rock_heap", "at": [-2.7, -0.7], "r": 1.3, "n": 80, "material": "stone:a0522d", "size": 0.2},
+    {"type": "rock_heap", "at": [0.1, -0.9], "r": 1.3, "n": 80, "material": "stone:1f1f24", "size": 0.2},
+    {"type": "stacks", "at": [2.8, -0.9], "w": 2.0, "d": 1.3, "rows": 5, "material": "stone_limestone_cut:cfc6b0", "size": [0.5, 0.28, 0.34]},
+    {"type": "prop", "name": "handcart", "at": [-2.0, 1.8], "variant": "loaded", "turn": 75},
+    {"type": "prop", "name": "shovel", "at": [0.4, 1.3]},
+    {"type": "prop", "name": "basket", "at": [-0.3, 1.6], "variant": "deep"},
+    {"preset": "fence", "points": [[-4.3, 2.7], [-4.3, -2.7], [4.3, -2.7], [4.3, 2.7]]}
   ]},
-  "timberstore": {"note": "Skład drzewny: kłody pod wiatą i stosy desek.", "items": [
+  "timberstore": {"note": "Skład drzewny: wielkie piramidy kłód i sterty desek.", "items": [
     {"preset": "ground", "w": 8.6, "d": 5.6},
-    {"preset": "shed", "w": 5.0, "d": 2.6, "at": [-1.2, -1.3], "eave": 2.2, "ridge": 3.0},
-    {"type": "timber_stack", "at": [-1.2, -1.3], "length": 3.6, "n": 5, "rows": 4},
-    {"type": "timber_stack", "at": [-2.0, 1.5], "length": 3.2, "n": 3, "rows": 2},
-    {"type": "stacks", "at": [2.9, -1.2], "w": 2.2, "d": 0.8, "rows": 7, "material": "wood_oak_riven:b08a5c", "size": [1.1, 0.09, 0.2]},
-    {"type": "stacks", "at": [2.4, 1.4], "w": 2.2, "d": 0.6, "rows": 3, "material": "wood_oak_riven:a07a50", "size": [1.1, 0.09, 0.2]},
-    {"type": "stump", "at": [0.6, 1.7]}
+    {"type": "timber_stack", "at": [-2.2, -1.0], "length": 3.4, "n": 6, "rows": 5, "r": 0.18},
+    {"type": "timber_stack", "at": [1.7, -1.1], "length": 2.8, "n": 5, "rows": 4, "r": 0.18},
+    {"type": "timber_stack", "at": [-1.9, 1.7], "length": 3.0, "n": 3, "rows": 2},
+    {"type": "stacks", "at": [2.6, 1.3], "w": 2.4, "d": 0.9, "rows": 5, "material": "wood_oak_riven:c49a62", "size": [1.1, 0.09, 0.22]},
+    {"type": "stump", "at": [0.4, 2.1]}
   ]},
-  "smelter": {"note": "Huta: dymarki, mielerz na węgiel, ruda i żużel.", "items": [
+  "smelter": {"note": "Huta: dwie wysokie dymarki z żarem, mielerz, ruda i sztaby żelaza.", "items": [
     {"preset": "ground", "w": 8.6, "d": 8.6},
-    {"preset": "house", "w": 3.6, "d": 3.0, "at": [-1.4, -2.3], "doors": [{"side": "front", "u": 0, "width": 0.9, "height": 1.65}], "main": true},
-    {"preset": "shed", "w": 3.4, "d": 2.2, "at": [2.2, -2.6], "eave": 2.4, "ridge": 3.2},
-    {"type": "rock_heap", "at": [2.2, -2.6], "r": 0.95, "n": 40, "material": "stone:8a5638", "size": 0.15},
-    {"type": "bloomery", "at": [1.2, 0.6]},
-    {"type": "bloomery", "at": [2.9, 2.2], "turn": -40},
-    {"type": "mound", "at": [-2.6, 2.2], "r": 1.3, "h": 1.25, "vent": true, "material": "ground:4a3a2a"},
-    {"type": "timber_stack", "at": [-0.4, 3.4], "length": 1.6, "n": 3, "rows": 2, "r": 0.13},
-    {"type": "prop", "name": "basket", "variant": "deep", "at": [0.2, -0.2]},
-    {"type": "prop", "name": "handcart", "at": [3.3, -0.4], "turn": 20}
+    {"preset": "house", "w": 3.0, "d": 2.6, "at": [-2.4, -2.6], "doors": [{"side": "front", "u": 1.0, "width": 0.9, "height": 1.65}], "main": true},
+    {"type": "rock_heap", "at": [2.3, -2.6], "r": 1.2, "n": 60, "material": "stone:a0522d", "size": 0.17},
+    {"type": "bloomery", "at": [0.2, 0.2], "h": 2.0},
+    {"type": "bloomery", "at": [2.6, 1.3], "h": 1.7, "turn": -40},
+    {"type": "mound", "at": [-2.6, 1.9], "r": 1.25, "h": 1.2, "vent": true, "material": "ground:3a2e24"},
+    {"type": "stacks", "at": [0.2, 3.2], "w": 1.8, "d": 0.8, "rows": 4, "material": "metal_iron_wrought", "size": [0.55, 0.1, 0.16]},
+    {"type": "prop", "name": "handcart", "at": [3.2, -0.6], "turn": 20}
   ]},
-  "toolforge": {"note": "Kuźnia narzędzi: warsztat i palenisko pod wiatą.", "items": [
+  "toolforge": {"note": "Kuźnia narzędzi: palenisko pod gołym niebem i wielkie kowadło przed warsztatem.", "items": [
     {"preset": "ground", "w": 5.6, "d": 8.6},
-    {"preset": "shop", "w": 4.4, "d": 3.2, "at": [0, -2.6], "doors": [{"side": "front", "u": 0, "width": 1.1, "height": 1.8}], "main": true},
-    {"preset": "shed", "w": 3.6, "d": 2.6, "at": [0.1, 1.2], "eave": 2.4, "ridge": 3.1},
-    {"type": "smithy", "at": [0.3, 1.2]},
-    {"type": "prop", "name": "barrel", "variant": "open", "at": [-2.1, 2.9]},
-    {"type": "prop", "name": "table", "at": [1.5, 3.3]},
-    {"type": "stacks", "at": [-1.4, 3.6], "w": 1.2, "d": 0.5, "rows": 3, "material": "metal_iron_wrought", "size": [0.4, 0.08, 0.12]},
-    {"type": "woodpile", "at": [2.0, -0.3], "turn": 90, "cols": 5, "rows": 4, "with_roof": false}
+    {"preset": "shop", "w": 3.6, "d": 2.8, "at": [-0.4, -2.8], "doors": [{"side": "front", "u": 0.4, "width": 1.1, "height": 1.8}], "main": true},
+    {"type": "smithy", "at": [-0.7, 0.3]},
+    {"type": "anvil", "at": [0.9, 2.5], "size": 2.1},
+    {"type": "vat", "at": [-1.9, 2.6], "r": 0.42, "h": 0.6},
+    {"type": "stacks", "at": [-1.4, 3.7], "w": 1.4, "d": 0.5, "rows": 3, "material": "metal_iron_wrought", "size": [0.45, 0.08, 0.12]},
+    {"type": "woodpile", "at": [2.3, -0.7], "turn": 90, "cols": 4, "rows": 4, "with_roof": false}
   ]},
   "armory": {"note": "Zbrojownia: skład broni i tarcz.", "items": [
     {"preset": "ground", "w": 8.6, "d": 5.6},

@@ -112,15 +112,15 @@
      2
     ],
     "entrance": [
-     -0.6,
-     0.3
+     -1.2,
+     -0.3
     ],
     "size_m": [
-     6.03,
-     4.44,
+     5.93,
+     3.99,
      5.87
     ],
-    "triangles": 4760,
+    "triangles": 4928,
     "glb": "generated/buildings/franks/woodcutter.glb"
    },
    "forester": {
@@ -130,15 +130,15 @@
      2
     ],
     "entrance": [
-     -0.6,
-     0.3
+     -1.3,
+     -0.3
     ],
     "size_m": [
      5.79,
-     3.43,
+     3.16,
      5.72
     ],
-    "triangles": 3854,
+    "triangles": 3504,
     "glb": "generated/buildings/franks/forester.glb"
    },
    "sawmill": {
@@ -149,11 +149,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.38,
-     3.64,
+     8.69,
+     1.94,
      6.11
     ],
-    "triangles": 4036,
+    "triangles": 4072,
     "glb": "generated/buildings/franks/sawmill.glb"
    },
    "hunter": {
@@ -163,15 +163,15 @@
      2
     ],
     "entrance": [
-     -1.05,
-     0.9
+     -1.3,
+     -0.1
     ],
     "size_m": [
-     6.26,
-     4.91,
+     5.85,
+     4.57,
      5.85
     ],
-    "triangles": 6529,
+    "triangles": 4268,
     "glb": "generated/buildings/franks/hunter.glb"
    },
    "dairy": {
@@ -181,15 +181,15 @@
      3
     ],
     "entrance": [
-     0.0,
-     -1.0
+     -0.5,
+     -1.5
     ],
     "size_m": [
-     5.58,
-     4.31,
-     8.96
+     5.79,
+     4.01,
+     8.86
     ],
-    "triangles": 8761,
+    "triangles": 21440,
     "glb": "generated/buildings/franks/dairy.glb"
    },
    "orchard": {
@@ -248,14 +248,14 @@
     ],
     "entrance": [
      0.0,
-     0.8
+     0.3
     ],
     "size_m": [
      8.51,
-     4.58,
-     5.87
+     4.38,
+     5.97
     ],
-    "triangles": 11372,
+    "triangles": 13556,
     "glb": "generated/buildings/franks/store.glb"
    },
    "temple": {
@@ -287,11 +287,11 @@
      -0.2
     ],
     "size_m": [
-     11.6,
-     4.51,
-     8.68
+     11.56,
+     4.65,
+     8.64
     ],
-    "triangles": 19728,
+    "triangles": 19204,
     "glb": "generated/buildings/franks/settlement.glb"
    },
    "minestore": {
@@ -302,11 +302,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.41,
-     3.36,
-     5.73
+     8.73,
+     1.61,
+     6.03
     ],
-    "triangles": 8324,
+    "triangles": 17492,
     "glb": "generated/buildings/franks/minestore.glb"
    },
    "timberstore": {
@@ -317,11 +317,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.47,
-     3.23,
+     8.23,
+     1.61,
      5.56
     ],
-    "triangles": 3240,
+    "triangles": 5476,
     "glb": "generated/buildings/franks/timberstore.glb"
    },
    "wall_post": {
@@ -488,14 +488,14 @@
     ],
     "entrance": [
      -1.6,
-     -0.8
+     -1.5
     ],
     "size_m": [
      5.74,
-     4.65,
-     9.14
+     4.35,
+     8.97
     ],
-    "triangles": 8105,
+    "triangles": 7400,
     "glb": "generated/buildings/franks/bakery.glb"
    },
    "ironmine": {
@@ -507,10 +507,10 @@
     "entrance": null,
     "size_m": [
      8.67,
-     2.83,
+     2.89,
      8.76
     ],
-    "triangles": 13608,
+    "triangles": 20008,
     "glb": "generated/buildings/franks/ironmine.glb"
    },
    "coalmine": {
@@ -522,10 +522,10 @@
     "entrance": null,
     "size_m": [
      8.67,
-     2.47,
+     2.51,
      8.75
     ],
-    "triangles": 16708,
+    "triangles": 21508,
     "glb": "generated/buildings/franks/coalmine.glb"
    },
    "smelter": {
@@ -536,14 +536,14 @@
     ],
     "entrance": [
      -1.4,
-     -0.8
+     -1.3
     ],
     "size_m": [
-     8.57,
-     4.4,
-     8.57
+     8.59,
+     4.15,
+     8.69
     ],
-    "triangles": 13576,
+    "triangles": 13592,
     "glb": "generated/buildings/franks/smelter.glb"
    },
    "toolforge": {
@@ -554,14 +554,14 @@
     ],
     "entrance": [
      0.0,
-     -1.0
+     -1.4
     ],
     "size_m": [
-     5.57,
-     4.28,
+     5.75,
+     4.08,
      8.91
     ],
-    "triangles": 7924,
+    "triangles": 5824,
     "glb": "generated/buildings/franks/toolforge.glb"
    },
    "armory": {
@@ -605,14 +605,14 @@
     ],
     "entrance": [
      -1.3,
-     -0.8
+     -1.5
     ],
     "size_m": [
-     5.37,
-     4.41,
-     9.01
+     5.74,
+     4.14,
+     9.02
     ],
-    "triangles": 10460,
+    "triangles": 10360,
     "glb": "generated/buildings/franks/winery.glb"
    },
    "barracks": {
@@ -623,14 +623,14 @@
     ],
     "entrance": [
      0.0,
-     -0.7
+     -1.1
     ],
     "size_m": [
-     9.12,
-     4.89,
-     9.12
+     9.03,
+     4.69,
+     9.13
     ],
-    "triangles": 15488,
+    "triangles": 12856,
     "glb": "generated/buildings/franks/barracks.glb"
    }
   },
@@ -679,14 +679,14 @@
     ],
     "entrance": [
      -1.2,
-     0.3
+     -0.4
     ],
     "size_m": [
-     5.65,
+     5.47,
      3.04,
-     5.71
+     5.81
     ],
-    "triangles": 2332,
+    "triangles": 3180,
     "glb": "generated/buildings/saracens/woodcutter.glb"
    },
    "forester": {
@@ -697,14 +697,14 @@
     ],
     "entrance": [
      -1.4,
-     0.3
+     -0.45
     ],
     "size_m": [
-     5.68,
-     3.07,
-     5.62
+     5.52,
+     3.04,
+     5.67
     ],
-    "triangles": 4254,
+    "triangles": 3840,
     "glb": "generated/buildings/saracens/forester.glb"
    },
    "sawmill": {
@@ -715,11 +715,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.43,
-     3.03,
+     8.67,
+     1.94,
      6.05
     ],
-    "triangles": 4140,
+    "triangles": 4072,
     "glb": "generated/buildings/saracens/sawmill.glb"
    },
    "hunter": {
@@ -730,14 +730,14 @@
     ],
     "entrance": [
      -1.1,
-     0.5
+     -0.1
     ],
     "size_m": [
      5.58,
-     3.04,
+     3.14,
      5.69
     ],
-    "triangles": 2121,
+    "triangles": 2232,
     "glb": "generated/buildings/saracens/hunter.glb"
    },
    "dairy": {
@@ -747,15 +747,15 @@
      3
     ],
     "entrance": [
-     0.0,
-     -1.0
+     -0.5,
+     -1.5
     ],
     "size_m": [
      5.8,
      2.94,
-     8.82
+     8.72
     ],
-    "triangles": 3173,
+    "triangles": 17292,
     "glb": "generated/buildings/saracens/dairy.glb"
    },
    "orchard": {
@@ -814,14 +814,14 @@
     ],
     "entrance": [
      0.0,
-     0.8
+     0.3
     ],
     "size_m": [
      8.56,
-     3.35,
+     3.25,
      5.51
     ],
-    "triangles": 4310,
+    "triangles": 8918,
     "glb": "generated/buildings/saracens/store.glb"
    },
    "temple": {
@@ -851,10 +851,10 @@
     ],
     "size_m": [
      11.63,
-     3.42,
+     4.65,
      8.67
     ],
-    "triangles": 6132,
+    "triangles": 6632,
     "glb": "generated/buildings/saracens/settlement.glb"
    },
    "minestore": {
@@ -865,11 +865,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.51,
-     2.72,
-     5.67
+     9.0,
+     1.67,
+     6.15
     ],
-    "triangles": 8464,
+    "triangles": 15744,
     "glb": "generated/buildings/saracens/minestore.glb"
    },
    "timberstore": {
@@ -881,10 +881,10 @@
     "entrance": null,
     "size_m": [
      8.47,
-     2.61,
+     1.61,
      5.55
     ],
-    "triangles": 3368,
+    "triangles": 5476,
     "glb": "generated/buildings/saracens/timberstore.glb"
    },
    "wall_post": {
@@ -1047,15 +1047,15 @@
      3
     ],
     "entrance": [
-     -1.1,
-     -1.0
+     -1.5,
+     -1.5
     ],
     "size_m": [
      5.56,
      2.94,
-     8.7
+     8.8
     ],
-    "triangles": 4077,
+    "triangles": 5353,
     "glb": "generated/buildings/saracens/incense.glb"
    },
    "cotton": {
@@ -1084,14 +1084,14 @@
     ],
     "entrance": [
      -1.35,
-     -1.2
+     -1.5
     ],
     "size_m": [
      5.44,
      2.94,
-     8.71
+     8.81
     ],
-    "triangles": 4136,
+    "triangles": 3608,
     "glb": "generated/buildings/saracens/weaver.glb"
    },
    "pottery": {
@@ -1138,11 +1138,11 @@
      1.5
     ],
     "size_m": [
-     8.6,
+     8.54,
      4.67,
      8.51
     ],
-    "triangles": 5182,
+    "triangles": 3658,
     "glb": "generated/buildings/saracens/bathhouse.glb"
    },
    "caravanserai": {
@@ -1153,11 +1153,11 @@
     ],
     "entrance": null,
     "size_m": [
-     12.51,
-     4.69,
-     9.1
+     11.65,
+     3.41,
+     8.39
     ],
-    "triangles": 4266,
+    "triangles": 11018,
     "glb": "generated/buildings/saracens/caravanserai.glb"
    },
    "guardpost": {
@@ -1224,14 +1224,14 @@
     ],
     "entrance": [
      -1.2,
-     0.3
+     -0.4
     ],
     "size_m": [
-     6.07,
-     3.95,
-     5.94
+     5.83,
+     3.65,
+     6.03
     ],
-    "triangles": 16044,
+    "triangles": 11672,
     "glb": "generated/buildings/vikings/woodcutter.glb"
    },
    "forester": {
@@ -1242,14 +1242,14 @@
     ],
     "entrance": [
      -1.4,
-     0.3
+     -0.45
     ],
     "size_m": [
-     5.78,
-     3.98,
-     5.91
+     5.88,
+     3.6,
+     5.95
     ],
-    "triangles": 16794,
+    "triangles": 12004,
     "glb": "generated/buildings/vikings/forester.glb"
    },
    "sawmill": {
@@ -1260,11 +1260,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.51,
-     3.84,
+     8.69,
+     1.94,
      6.11
     ],
-    "triangles": 6568,
+    "triangles": 4072,
     "glb": "generated/buildings/vikings/sawmill.glb"
    },
    "hunter": {
@@ -1275,14 +1275,14 @@
     ],
     "entrance": [
      -1.1,
-     0.5
+     -0.1
     ],
     "size_m": [
      5.84,
-     4.05,
+     3.75,
      5.96
     ],
-    "triangles": 14653,
+    "triangles": 11612,
     "glb": "generated/buildings/vikings/hunter.glb"
    },
    "dairy": {
@@ -1292,15 +1292,15 @@
      3
     ],
     "entrance": [
-     0.0,
-     -1.0
+     -0.5,
+     -1.5
     ],
     "size_m": [
-     5.58,
-     3.94,
-     8.99
+     5.8,
+     3.69,
+     8.89
     ],
-    "triangles": 6549,
+    "triangles": 19764,
     "glb": "generated/buildings/vikings/dairy.glb"
    },
    "orchard": {
@@ -1359,14 +1359,14 @@
     ],
     "entrance": [
      0.0,
-     0.8
+     0.3
     ],
     "size_m": [
      8.53,
-     4.24,
-     5.9
+     4.08,
+     6.04
     ],
-    "triangles": 8888,
+    "triangles": 11792,
     "glb": "generated/buildings/vikings/store.glb"
    },
    "temple": {
@@ -1398,11 +1398,11 @@
      -0.2
     ],
     "size_m": [
-     11.59,
-     4.61,
-     8.73
+     11.55,
+     4.65,
+     8.69
     ],
-    "triangles": 32240,
+    "triangles": 31636,
     "glb": "generated/buildings/vikings/settlement.glb"
    },
    "minestore": {
@@ -1413,11 +1413,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.53,
-     3.54,
-     5.84
+     8.74,
+     1.64,
+     6.05
     ],
-    "triangles": 11060,
+    "triangles": 16224,
     "glb": "generated/buildings/vikings/minestore.glb"
    },
    "timberstore": {
@@ -1429,10 +1429,10 @@
     "entrance": null,
     "size_m": [
      8.44,
-     3.43,
-     5.64
+     1.6,
+     5.48
     ],
-    "triangles": 5820,
+    "triangles": 5476,
     "glb": "generated/buildings/vikings/timberstore.glb"
    },
    "wall_post": {
@@ -1584,14 +1584,14 @@
     ],
     "entrance": [
      3.3,
-     1.4
+     0.3
     ],
     "size_m": [
      8.84,
-     3.36,
+     3.44,
      8.5
     ],
-    "triangles": 11100,
+    "triangles": 16676,
     "glb": "generated/buildings/vikings/charburner.glb"
    },
    "mead": {
@@ -1601,15 +1601,15 @@
      3
     ],
     "entrance": [
-     1.1,
-     -0.7
+     0.2,
+     -1.35
     ],
     "size_m": [
-     5.5,
-     4.76,
-     8.89
+     5.71,
+     4.43,
+     8.94
     ],
-    "triangles": 11408,
+    "triangles": 9216,
     "glb": "generated/buildings/vikings/mead.glb"
    },
    "dock": {
@@ -1638,14 +1638,14 @@
     ],
     "entrance": [
      -1.4,
-     -0.8
+     -1.3
     ],
     "size_m": [
-     8.58,
-     3.99,
-     8.55
+     8.6,
+     3.83,
+     8.64
     ],
-    "triangles": 23388,
+    "triangles": 20460,
     "glb": "generated/buildings/vikings/smelter.glb"
    },
    "toolforge": {
@@ -1656,14 +1656,14 @@
     ],
     "entrance": [
      0.0,
-     -1.0
+     -1.4
     ],
     "size_m": [
-     5.55,
-     3.86,
+     5.71,
+     3.69,
      9.01
     ],
-    "triangles": 8672,
+    "triangles": 4828,
     "glb": "generated/buildings/vikings/toolforge.glb"
    },
    "armory": {
@@ -1745,14 +1745,14 @@
     ],
     "entrance": [
      -1.2,
-     0.3
+     -0.4
     ],
     "size_m": [
-     6.03,
-     4.07,
-     6.02
+     5.9,
+     3.75,
+     6.13
     ],
-    "triangles": 7580,
+    "triangles": 7424,
     "glb": "generated/buildings/slavs/woodcutter.glb"
    },
    "forester": {
@@ -1763,14 +1763,14 @@
     ],
     "entrance": [
      -1.4,
-     0.3
+     -0.45
     ],
     "size_m": [
-     5.81,
-     4.1,
-     6.02
+     5.91,
+     3.7,
+     6.03
     ],
-    "triangles": 9618,
+    "triangles": 7696,
     "glb": "generated/buildings/slavs/forester.glb"
    },
    "sawmill": {
@@ -1781,11 +1781,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.52,
-     3.64,
+     8.71,
+     1.94,
      6.06
     ],
-    "triangles": 4036,
+    "triangles": 4072,
     "glb": "generated/buildings/slavs/sawmill.glb"
    },
    "hunter": {
@@ -1796,14 +1796,14 @@
     ],
     "entrance": [
      -1.1,
-     0.5
+     -0.1
     ],
     "size_m": [
      5.9,
-     4.18,
-     5.97
+     3.86,
+     5.98
     ],
-    "triangles": 7189,
+    "triangles": 6500,
     "glb": "generated/buildings/slavs/hunter.glb"
    },
    "dairy": {
@@ -1813,15 +1813,15 @@
      3
     ],
     "entrance": [
-     0.0,
-     -1.0
+     -0.5,
+     -1.5
     ],
     "size_m": [
-     5.55,
-     4.38,
-     9.03
+     5.81,
+     4.08,
+     8.93
     ],
-    "triangles": 9869,
+    "triangles": 22792,
     "glb": "generated/buildings/slavs/dairy.glb"
    },
    "orchard": {
@@ -1880,14 +1880,14 @@
     ],
     "entrance": [
      0.0,
-     0.8
+     0.3
     ],
     "size_m": [
      8.54,
-     4.75,
-     5.88
+     4.55,
+     5.98
     ],
-    "triangles": 11408,
+    "triangles": 13604,
     "glb": "generated/buildings/slavs/store.glb"
    },
    "temple": {
@@ -1916,11 +1916,11 @@
      -0.2
     ],
     "size_m": [
-     11.54,
-     4.88,
-     8.74
+     11.46,
+     4.95,
+     8.72
     ],
-    "triangles": 23836,
+    "triangles": 23224,
     "glb": "generated/buildings/slavs/settlement.glb"
    },
    "minestore": {
@@ -1931,11 +1931,11 @@
     ],
     "entrance": null,
     "size_m": [
-     8.5,
-     3.32,
-     5.69
+     8.73,
+     1.63,
+     6.01
     ],
-    "triangles": 8324,
+    "triangles": 17492,
     "glb": "generated/buildings/slavs/minestore.glb"
    },
    "timberstore": {
@@ -1947,10 +1947,10 @@
     "entrance": null,
     "size_m": [
      8.36,
-     3.23,
+     1.61,
      5.58
     ],
-    "triangles": 3240,
+    "triangles": 5476,
     "glb": "generated/buildings/slavs/timberstore.glb"
    },
    "wall_post": {
@@ -2065,15 +2065,15 @@
      2
     ],
     "entrance": [
-     -1.35,
-     0.3
+     -1.25,
+     -0.3
     ],
     "size_m": [
-     5.76,
-     4.07,
-     6.04
+     5.61,
+     3.7,
+     5.96
     ],
-    "triangles": 9445,
+    "triangles": 14688,
     "glb": "generated/buildings/slavs/gatherer.glb"
    },
    "field": {
@@ -2098,15 +2098,15 @@
      3
     ],
     "entrance": [
-     -1.1,
-     -0.7
+     -1.0,
+     -1.3
     ],
     "size_m": [
-     5.49,
-     4.45,
+     6.11,
+     4.15,
      8.91
     ],
-    "triangles": 8140,
+    "triangles": 8620,
     "glb": "generated/buildings/slavs/kasha.glb"
    },
    "bartnik": {
@@ -2134,15 +2134,15 @@
      3
     ],
     "entrance": [
-     1.1,
-     -0.7
+     0.2,
+     -1.35
     ],
     "size_m": [
-     5.55,
-     4.45,
-     8.91
+     5.83,
+     4.15,
+     8.96
     ],
-    "triangles": 9697,
+    "triangles": 10720,
     "glb": "generated/buildings/slavs/waxery.glb"
    },
    "trapper": {
@@ -2152,15 +2152,15 @@
      2
     ],
     "entrance": [
-     -1.35,
-     0.3
+     -1.3,
+     -0.4
     ],
     "size_m": [
-     5.79,
-     4.1,
-     6.0
+     5.89,
+     3.75,
+     6.04
     ],
-    "triangles": 6617,
+    "triangles": 8088,
     "glb": "generated/buildings/slavs/trapper.glb"
    },
    "tannery": {
@@ -2171,14 +2171,14 @@
     ],
     "entrance": [
      -1.45,
-     -0.9
+     -1.8
     ],
     "size_m": [
-     5.42,
-     4.35,
-     8.84
+     5.72,
+     3.95,
+     8.94
     ],
-    "triangles": 8016,
+    "triangles": 7204,
     "glb": "generated/buildings/slavs/tannery.glb"
    },
    "sauna": {
@@ -2189,14 +2189,14 @@
     ],
     "entrance": [
      -1.05,
-     0.3
+     -0.1
     ],
     "size_m": [
-     5.62,
-     3.36,
-     6.23
+     5.74,
+     3.24,
+     6.05
     ],
-    "triangles": 7600,
+    "triangles": 7408,
     "glb": "generated/buildings/slavs/sauna.glb"
    }
   }

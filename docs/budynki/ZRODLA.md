@@ -9,6 +9,18 @@ Oznaczenia:
 
 Wymiary modeli wynikają z obrysów gry, nie z pomiarów zabytków. Źródła dały układ, materiały i proporcje.
 
+## Zasada nadrzędna: budynek rozpoznaje się na pierwszy rzut oka
+
+Gracz bez podpisu ma wiedzieć, do czego budynek służy. Ma to pierwszeństwo przed realizmem. Dlatego:
+
+- każdy zawód ma **jeden duży znak** na przodzie działki (krowy, prasa, świece, sągi kłód…), a chata jest mała i stoi z tyłu;
+- znak nie stoi pod dachem, bo dach go zasłania z kamery;
+- znaki są **większe niż w życiu** (siekiera, kowadło, kadzielnica), a wielki róg na słupach przy miodosytni to umowa
+  gry, nie zwyczaj z epoki [G];
+- kontrola: arkusz bez podpisów w skali gry; nowy budynek nie może wyglądać jak chata z drobiazgiem obok.
+
+Sprawdzone tylko okiem autora na renderach (2026-12-24), nie na graczach.
+
 ## Frankowie
 
 | Budynek | Podstawa |
