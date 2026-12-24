@@ -14,14 +14,17 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
 import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
+from dataclasses import replace
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "kuznia" / "asset-forge"))
 
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 
 from forge.camera import iso2to1  # noqa: E402
@@ -120,14 +123,32 @@ def entrance_gap(scene: Scene, entry: dict) -> float | None:
     return abs(mine[axis] - (door["y"] if axis else door["x"]) * TILE_M)
 
 
+def drop_hidden(scene: Scene) -> Scene:
+    """Remove what the game camera can never see: faces that look down and lie on the ground (the underside of the yard is half
+    of its texture)."""
+    for o in scene.objects():
+        world = scene.world_mesh(o.id)
+        if not len(world.triangles):
+            continue
+        a, b, c = (world.vertices[world.triangles[:, k]] for k in range(3))
+        normal = np.cross(b - a, c - a)
+        down = normal[:, 1] < -0.99 * np.linalg.norm(normal, axis=1)
+        keep = ~(down & (np.maximum(np.maximum(a[:, 1], b[:, 1]), c[:, 1]) < 0.02))
+        if not keep.all():
+            o.mesh = replace(o.mesh, triangles=o.mesh.triangles[keep], tri_material=o.mesh.tri_material[keep],
+                             tri_part=o.mesh.tri_part[keep], tri_uv=None if o.mesh.tri_uv is None else o.mesh.tri_uv[keep])
+    return scene
+
+
 def bake(nation: str, model: str, texel_scale: float) -> tuple[str, int]:
     """One GLB; its own function so that models bake in parallel processes."""
     styles = load(DATA / "styles.json")
     recipe, entry = next((r, e) for m, r, e in plan(nation) if m == model)
-    scene = build(nation, model, recipe, entry, styles)
+    scene = drop_hidden(build(nation, model, recipe, entry, styles))
     path = ROOT / "godot" / "generated" / "buildings" / nation / f"{model}.glb"
     path.parent.mkdir(parents=True, exist_ok=True)
-    export_scene_glb(scene, path, style="painted-rts", seed=7, navigation=None, audit="off", pack=True,
+    export_scene_glb(scene, path, style="painted-rts", seed=7, navigation=None, audit="off", pack=True, merge_objects=True,
+                     shared_textures=path.parent.parent / "textures",
                      budget={"chain": [{"use": "mesh", "from_px": 0}], "character": {"glb": {"texel_scale": texel_scale}}})
     return f"{nation}/{model}", path.stat().st_size
 
@@ -188,7 +209,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--px-per-m", type=float, default=26.0)
     ap.add_argument("--glb", action="store_true", help="bake GLB into godot/generated/buildings/")
     ap.add_argument("--jobs", type=int, default=1, help="parallel processes for --glb")
-    ap.add_argument("--texel-scale", type=float, default=2.3, help="coarseness of the baked textures (as the accepted models)")
+    ap.add_argument("--texel-scale", type=float, default=8.0, help="coarseness of a model's own textures (ground, hides); shared tiles are fixed")
     ap.add_argument("--manifest", action="store_true", help="write godot/data/buildings.json")
     args = ap.parse_args(argv)
     if args.manifest and (args.nation or args.only):
@@ -235,6 +256,8 @@ def main(argv: list[str] | None = None) -> int:
         path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1, allow_nan=False) + "\n", encoding="utf-8")
         print("manifest:", path)
     if args.glb:
+        textures = ROOT / "godot" / "generated" / "buildings" / "textures"
+        shutil.rmtree(textures, ignore_errors=True)         # only the tiles this bake uses
         size = 0
         with ProcessPoolExecutor(max_workers=max(args.jobs, 1)) as pool:
             jobs = [pool.submit(bake, nation, model, args.texel_scale) for nation, records in manifest["nations"].items() for model in records]
@@ -242,7 +265,8 @@ def main(argv: list[str] | None = None) -> int:
                 name, bytes_ = job.result()
                 size += bytes_
                 print(f"glb {done}/{len(jobs)} {name} {bytes_ / 1e6:.1f} MB", flush=True)
-        print(f"glb total {size / 1e6:.0f} MB")
+        pictures = sum(f.stat().st_size for f in textures.glob("*.png"))
+        print(f"glb total {size / 1e6:.0f} MB + wspólne tekstury {pictures / 1e6:.1f} MB")
     print(f"built {total} models in {time.time() - started:.0f} s; {len(failures)} with problems")
     for line in failures:
         print("  " + line)

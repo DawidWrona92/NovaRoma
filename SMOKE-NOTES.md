@@ -63,6 +63,18 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   Test w Godocie wykrył pusty model `wall_post` (Frankowie, Saraceni), którego nie złapał test generatora ani kontrola obrysu
   (pusta scena „mieści się” w polu). Poprawione w `a5158444`; skrypt i test odrzucają teraz puste modele.
   **Do zrobienia przed grą:** 400 MB GLB to dużo — tekstury wspólne dla wielu modeli albo rzadsze teksele.
+  Zrobione tego samego dnia — niżej.
+
+- **2026-12-24 — optymalizacja rozmiaru.** Wspólne kafle tekstur dla całego zestawu, scalenie nieruchomych obiektów, usunięcie
+  niewidocznych spodów, rzadsze teksele ziemi (`--texel-scale 8`). Pomiar: wszystkie 128 modeli, te same ustawienia importu.
+
+  | | przed | po |
+  |---|---|---|
+  | pliki GLB (+ wspólne PNG) | 392 MB | 99 + 5,5 MB |
+  | po imporcie w Godocie (trafia do gry) | 891 MB | 76 MB |
+  | tekstury w pamięci karty | 861 MB | 44 MB |
+  | wywołania rysowania (wszystkie modele na ekranie) | 6274 | 3308 |
+  | wypiek na 4 rdzeniach | 942 s | ok. 70 s |
 
 ## 2. Gdzie dokumentacja zawiodła
 
@@ -85,6 +97,13 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Palisada niższa niż 1,85 m** miała drugą belkę na sztywnej wysokości 1,65 m, czyli nad palami. Poprawka w generatorze.
 - **Czas eksportu GLB** nie jest nigdzie opisany: przy `texel_scale=1` model trwa ok. 2 min, przy 2,3 ok. 30 s; większość to kompresja PNG.
   Nastawa `budget.character.glb.texel_scale` działa też dla scen statycznych, choć nazwa sugeruje tylko postacie.
+- **Godot Compatibility nie przelicza kolorów wierzchołków z liniowych** (glTF `COLOR_0` jest liniowy): wychodzą dużo za ciemne.
+  Skrypt importu `godot/import/vertex_colours.gd` zapisuje je jako sRGB i ustawia `vertex_color_is_srgb`.
+- **Skrypt importu, który podmienia powierzchnie siatki, musi usunąć `shadow_mesh`.** Inaczej stara siatka cieni (z kompresją
+  pozycji) zostaje i model rzuca tylko strzępy cienia. Bez komunikatu błędu; wyszło dopiero w porównaniu obrazów.
+- **Wzory Kuźni dobierają grubość linii do `px_per_m`** (domyślnie 24 px/m, jak mały sprite). Kto liczy wzór poza renderem
+  i wypiekiem atlasów, musi to ustawić (`materials.shading`), inaczej spoiny wychodzą grube jak bloki. Dokumentacja o tym milczy.
+- **Domyślny import tekstur w trybie bez okna** nie włącza kompresji ani mipmap; ustawione w `[importer_defaults]` projektu.
 - **`contact_sheet`** przy wielu dużych modelach daje bardzo szeroki obraz; arkusze przeglądowe skrypt składa sam.
 
 ## 3. Rozszerzenia i koszt
@@ -131,6 +150,9 @@ większość działki, rekwizyty były w skali 1:1, a wiaty zasłaniały to, co 
 | `forge.gen.historic_trades`: 22 duże znaki zawodów (zwierzęta, drewno, jedzenie, tkaniny, świece, metal, łaźnia) | ok. 430 wierszy |
 | przepisy gry: ok. 25 typów przebudowanych | przepisy JSON |
 
+| `forge.tiled_texture`: bezszwowe kafle wzorów wspólne dla zestawu; `export_scene_glb(shared_textures=…, merge_objects=True)` | ok. 300 wierszy z testami i przykładem |
+| gra: skrypt importu (kolory, cienie), galeria na zaimportowanych scenach, usuwanie niewidocznych spodów | ok. 70 wierszy |
+
 Zadziałało od razu: krowa z `creature_forge` jako statyczny element obejścia. Brakowało: wielbłąda, jelenia i narzędzi do
 sprawdzania czytelności (arkusz w skali gry robiliśmy własnym skryptem). **Propozycja dla Kuźni:** dym, para i ogień jako
 punkty emisji w metadanych modelu — ruch bardzo pomaga rozpoznać piekarnię, hutę, mielerz i łaźnię.
@@ -147,6 +169,10 @@ punkty emisji w metadanych modelu — ruch bardzo pomaga rozpoznać piekarnię, 
 
 - 2026-12-23: świadome różnice wobec sprite'ów 2D: Frankowie mają młyn wodny zamiast wiatraka; Dwór Franków to kamienny dom w ogrodzeniu
   z kamienną bramą (wg spisu Asnapium), bez muru z blankami; kościół ma wejście od wschodu (jak w grze), więc apsydę na zachodzie.
+
+- 2026-12-24: cena wspólnych tekstur — ściany i dachy nie mają już mchu, zawilgoceń ani zacieków (powtarzałyby się w pasy),
+  są czystsze i trochę jaśniejsze. Ziemia zachowuje własną teksturę. Zużycie budynków można przywrócić nakładką w silniku
+  (szum w przestrzeni świata), bez powiększania modeli.
 
 ## 5. Informacyjnie (przyszłość, nie zadanie)
 

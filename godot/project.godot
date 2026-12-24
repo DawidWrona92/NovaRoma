@@ -13,6 +13,19 @@ window/size/viewport_width=1280
 window/size/viewport_height=800
 window/stretch/mode="canvas_items"
 
+[importer_defaults]
+
+scene={
+"import_script/path": "res://import/vertex_colours.gd",
+"meshes/create_shadow_meshes": false,
+"meshes/generate_lods": false
+}
+texture={
+"compress/mode": 2,
+"detect_3d/compress_to": 0,
+"mipmaps/generate": true
+}
+
 [rendering]
 
 renderer/rendering_method="gl_compatibility"

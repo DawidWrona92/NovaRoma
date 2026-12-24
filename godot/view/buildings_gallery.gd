@@ -13,11 +13,11 @@ var anchors: Array[Vector3] = []
 
 
 static func load_glb(path: String) -> Node3D:
-	var document := GLTFDocument.new()
-	var state := GLTFState.new()
-	if document.append_from_file(ProjectSettings.globalize_path(path), state) != OK:
+	# The imported scene, as the game uses it: shared textures once, colours fixed by res://import/vertex_colours.gd.
+	if not ResourceLoader.exists(path):
 		return null
-	return document.generate_scene(state) as Node3D
+	var scene := load(path) as PackedScene
+	return null if scene == null else scene.instantiate() as Node3D
 
 
 func _ready() -> void:
@@ -46,7 +46,7 @@ func _ready() -> void:
 			$Assets.add_child(label)
 		top += ceilf(float(models.size()) / COLUMNS) * CELL + BLOCK_GAP
 	if missing > 0:
-		$Interface/Controls.text = "Brak %d modeli GLB: python tools/painted-rts/buildings.py --glb --jobs 4" % missing
+		$Interface/Controls.text = "Brak %d modeli GLB: python tools/painted-rts/buildings.py --glb --jobs 4, potem godot --headless --path godot --import" % missing
 	_jump(0)
 
 

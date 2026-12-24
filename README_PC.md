@@ -20,11 +20,13 @@ Strzałki przesuwają kamerę, a rolka myszy przybliża widok w scenie referency
 
 Przepisy to dane w `godot/assets/buildings/` (`common.json`, `<nacja>.json`, `styles.json`), źródła historyczne w
 [docs/budynki/ZRODLA.md](docs/budynki/ZRODLA.md), a lista modeli z obrysami, wejściami i tabelą masek murów w `godot/data/buildings.json`.
-Modeli GLB nie ma w gicie (są duże); trzeba je wypiec, co wymaga dostępu do prywatnego repo Kuźni:
+Modeli GLB nie ma w gicie (to wynik wypieku); trzeba je wypiec, co wymaga dostępu do prywatnego repo Kuźni. Modele dzielą tekstury
+z `godot/generated/buildings/textures/`, a gra ładuje je jako zaimportowane sceny (ustawienia w `godot/project.godot`):
 
 ```bash
 KUZNIA_REF=nova-roma/generatory-franki bash scripts/fetch_kuznia.sh
-python tools/painted-rts/buildings.py --glb --jobs 4          # ok. 20 min na 4 rdzeniach
+python tools/painted-rts/buildings.py --glb --jobs 4          # ok. 1-2 min na 4 rdzeniach; ok. 105 MB
+godot --headless --path godot --import                        # tekstury i modele do Godota (raz po wypieku)
 python tools/painted-rts/buildings.py --sheets out/buildings  # arkusze przeglądowe
 godot --headless --path godot --script res://tests/check_buildings.gd
 godot --path godot res://view/buildings_gallery.tscn          # strzałki, rolka, 1–4 = nacja
