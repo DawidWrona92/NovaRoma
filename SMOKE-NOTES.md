@@ -83,6 +83,9 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   Kinematyka szkieletu z Kuźni wystarczyła; pozy i zaginanie palców to nasz skrypt (w Skills).
 - **Druga frakcja (Frankowie)** powstała na tym samym kodzie postaci: nowe są przepisy, sprzęt i pozy. Sam wąs (`mustache`)
   wychodzi dobrze. Łuskę, obszycie tunik i wiązanie owijaczy trzeba było malować na gotowej teksturze.
+- **Trzecia frakcja (Saraceni)**: ten sam kod postaci. Lamelki i opaski na rękawach to tekstura na osobnej warstwie ubrania,
+  turban to osobny przedmiot. Źródeł z wymiarami jest tu dużo mniej niż dla Wikingów i Franków; szabla w IX w. była w kalifacie
+  rzadkością (większość mieczy prosta).
 
 ## 2. Gdzie dokumentacja zawiodła
 
@@ -122,6 +125,8 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
   o wierności. Klip `rest` z eksportu trzyma ręce za tułowiem. Poniżej 25 lat postaci nie ma, o czym mówi dopiero błąd.
   `correction_samples` dawało czarne dziury w ubraniu w nowej pozie, `hide` nie usuwało rzęs z eksportu.
   Dodanie nowej tekstury przez `cloth.File` bez `smooth()` kończy się błędem, który nie mówi, czego brakuje.
+  Koszula pod kolczugą przebija ją bez ostrzeżenia, jeśli kolczuga nie ma własnej spódnicy. Kontrola siatki odrzuca części
+  o wspólnych krawędziach jako `nonmanifold`.
 
 ## 3. Rozszerzenia i koszt
 
