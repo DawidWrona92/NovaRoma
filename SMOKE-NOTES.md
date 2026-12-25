@@ -86,6 +86,9 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Trzecia frakcja (Saraceni)**: ten sam kod postaci. Lamelki i opaski na rękawach to tekstura na osobnej warstwie ubrania,
   turban to osobny przedmiot. Źródeł z wymiarami jest tu dużo mniej niż dla Wikingów i Franków; szabla w IX w. była w kalifacie
   rzadkością (większość mieczy prosta).
+- **Czwarta frakcja (Słowianie)**: ten sam kod postaci. Hełm (szyszak z Giecza) i włócznia (jezioro Lednica) mają
+  wymiary z publikacji muzealnej; łuk, topór i strój to głównie domysł. Osobnego „słowiańskiego miecza” źródła nie znają.
+  Braki Kuźni: nie ma owijaczy ani haftu (malowane na teksturze), postać nie może mieć mniej niż 25 lat.
 
 ## 2. Gdzie dokumentacja zawiodła
 
@@ -199,7 +202,7 @@ Gra może przełączać stan budynku: cały, po burzy, naprawiony. Słabe strony
 nie widać, a szkoda po burzy z daleka jest mała. Elementy murów dostają tylko shader (bez wyłomów).
 
 - **Ludzie:** własna tekstura kolczugi, własne przedmioty (hełm, tarcze, miecz, łuk, włócznia, kołczan, nóż, czapka)
-  i własny skrypt renderu. Postać ze sprzętem ma ok. 127–179 tys. trójkątów
+  i własny skrypt renderu. Postać ze sprzętem ma ok. 127–182 tys. trójkątów
   i 12–21 MB, więc przed wstawieniem do gry potrzebny jest LOD i mniejsze tekstury.
 
 ## 4. Różnice względem kanonu
