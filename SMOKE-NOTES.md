@@ -89,6 +89,13 @@ Kuźnia z repo Skills `fea83d52` (kopia w `kuznia/` poza gitem, `scripts/fetch_k
 - **Czwarta frakcja (Słowianie)**: ten sam kod postaci. Hełm (szyszak z Giecza) i włócznia (jezioro Lednica) mają
   wymiary z publikacji muzealnej; łuk, topór i strój to głównie domysł. Osobnego „słowiańskiego miecza” źródła nie znają.
   Braki Kuźni: nie ma owijaczy ani haftu (malowane na teksturze), postać nie może mieć mniej niż 25 lat.
+- **Mieszkańcy (próbka: Słowianie)**: dziesięć zawodów z narzędziami, czytelnych z kamery gry. Strój i narzędzia to
+  głównie domysł. Rozszerzenia i braki Kuźni:
+  - dziewięć modeli narzędzi i naczyń zrobionych od zera; fartuch malowany, chusta to kaptur;
+  - długa spódnica z `wool_tunic` wychodzi z klapami między nogami, więc dół jest wycinany i zastępowany kloszem;
+  - kobiety dostają brodę, jeśli nie wpisać wprost `"none"`;
+  - skóra rąk i szyi kobiet przychodzi bez tekstury i w rendererze zgodności Godota jest za ciemna (poprawione po eksporcie);
+  - 81–122 tys. trójkątów i 8,5–12,5 MB na postać; brak animacji pracy i chodu w długiej sukni.
 
 ## 2. Gdzie dokumentacja zawiodła
 
